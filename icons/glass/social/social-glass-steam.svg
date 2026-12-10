@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint163_linear_20_1646" x1="179" y1="1614" x2="179" y2="1634" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint164_linear_20_1646" x1="179" y1="1614" x2="179" y2="1630" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.12" />
+</linearGradient>
+<linearGradient id="paint165_linear_20_1646" x1="179" y1="1614" x2="179" y2="1634" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint166_linear_20_1646" x1="179" y1="1614" x2="179" y2="1634" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint167_linear_20_1646" x1="179" y1="1614" x2="179" y2="1634" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+</defs><g transform="translate(-179, -1612)"><path d="M191 1633.5C196.247 1633.5 200.5 1629.25 200.5 1624C200.5 1618.75 196.247 1614.5 191 1614.5C185.753 1614.5 181.5 1618.75 181.5 1624C181.5 1629.25 185.753 1633.5 191 1633.5Z" fill="url(#paint163_linear_20_1646)" stroke-width="0.8" stroke="url(#paint164_linear_20_1646)" />
+<path d="M194.5 1624C196.157 1624 197.5 1622.66 197.5 1621C197.5 1619.34 196.157 1618 194.5 1618C192.843 1618 191.5 1619.34 191.5 1621C191.5 1622.66 192.843 1624 194.5 1624Z" fill="url(#paint165_linear_20_1646)" />
+<path d="M187.5 1631.1C188.936 1631.1 190.1 1629.94 190.1 1628.5C190.1 1627.06 188.936 1625.9 187.5 1625.9C186.064 1625.9 184.9 1627.06 184.9 1628.5C184.9 1629.94 186.064 1631.1 187.5 1631.1Z" fill="url(#paint166_linear_20_1646)" />
+<path d="M189.5 1627L192.8 1623" stroke-width="2.4" stroke-linecap="round" stroke="url(#paint167_linear_20_1646)" />
+</g></svg>

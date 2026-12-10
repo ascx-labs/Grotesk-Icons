@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint182_linear_20_562" x1="241" y1="541" x2="241" y2="561" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint183_linear_20_562" x1="241" y1="541" x2="241" y2="561" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint184_linear_20_562" x1="241" y1="541" x2="241" y2="555" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.1" />
+</linearGradient>
+</defs><g transform="translate(-241, -539)"><path d="M254 543H247C246.47 543 245.961 543.211 245.586 543.586C245.211 543.961 245 544.47 245 545V557C245 557.53 245.211 558.039 245.586 558.414C245.961 558.789 246.47 559 247 559H254" fill="url(#paint182_linear_20_562)" />
+<path d="M251 549.25H257V546L262.5 551L257 556V552.75H251V549.25Z" fill="url(#paint183_linear_20_562)" stroke-width="0.75" stroke-linejoin="round" stroke="url(#paint184_linear_20_562)" />
+</g></svg>

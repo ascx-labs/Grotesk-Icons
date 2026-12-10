@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint62_linear_20_1646" x1="879" y1="1294" x2="879" y2="1314" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint63_linear_20_1646" x1="879" y1="1294" x2="879" y2="1314" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint64_linear_20_1646" x1="879" y1="1294" x2="879" y2="1314" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint65_linear_20_1646" x1="879" y1="1294" x2="879" y2="1310" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.12" />
+</linearGradient>
+</defs><g transform="translate(-879, -1292)"><path d="M883 1306C883 1305.45 882.552 1305 882 1305C881.448 1305 881 1305.45 881 1306V1309.5C881 1310.05 881.448 1310.5 882 1310.5C882.552 1310.5 883 1310.05 883 1309.5V1306Z" fill="url(#paint62_linear_20_1646)" />
+<path d="M886 1304C886 1303.45 885.552 1303 885 1303C884.448 1303 884 1303.45 884 1304V1309.5C884 1310.05 884.448 1310.5 885 1310.5C885.552 1310.5 886 1310.05 886 1309.5V1304Z" fill="url(#paint63_linear_20_1646)" />
+<path d="M896.5 1310.5H886.5V1302.2C886.904 1301.46 887.495 1300.85 888.213 1300.41C888.932 1299.97 889.752 1299.73 890.592 1299.71C891.433 1299.69 892.264 1299.89 893.002 1300.29C893.741 1300.69 894.361 1301.28 894.8 1302C895.927 1301.77 897.098 1302.01 898.054 1302.64C899.011 1303.28 899.675 1304.27 899.9 1305.4C900.125 1306.53 899.894 1307.7 899.256 1308.65C898.619 1309.61 897.627 1310.27 896.5 1310.5Z" fill="url(#paint64_linear_20_1646)" stroke-width="0.8" stroke="url(#paint65_linear_20_1646)" />
+</g></svg>

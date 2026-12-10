@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint17_linear_20_562" x1="534" y1="91" x2="534" y2="111" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint18_linear_20_562" x1="534" y1="91" x2="534" y2="111" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint19_linear_20_562" x1="534" y1="91" x2="534" y2="105" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.1" />
+</linearGradient>
+</defs><g transform="translate(-534, -89)"><path d="M547.75 94.75C547.75 93.7835 546.966 93 546 93C545.034 93 544.25 93.7835 544.25 94.75V102.25C544.25 103.216 545.034 104 546 104C546.966 104 547.75 103.216 547.75 102.25V94.75Z" fill="url(#paint17_linear_20_562)" />
+<path d="M546 109L552.5 101.5H539.5L546 109Z" fill="url(#paint18_linear_20_562)" stroke-width="0.75" stroke-linejoin="round" stroke="url(#paint19_linear_20_562)" />
+</g></svg>

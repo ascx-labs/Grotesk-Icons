@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint11_linear_20_562" x1="337" y1="91" x2="337" y2="111" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint12_linear_20_562" x1="337" y1="91" x2="337" y2="111" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint13_linear_20_562" x1="337" y1="91" x2="337" y2="105" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.1" />
+</linearGradient>
+</defs><g transform="translate(-337, -89)"><path d="M352.8 104.8L357.5 109.5Z" fill="#475569" />
+<path d="M352.8 104.8L357.5 109.5" stroke-width="3.6" stroke-linecap="round" stroke="url(#paint11_linear_20_562)" />
+<path d="M348 107.25C352.004 107.25 355.25 104.004 355.25 100C355.25 95.9959 352.004 92.75 348 92.75C343.996 92.75 340.75 95.9959 340.75 100C340.75 104.004 343.996 107.25 348 107.25Z" fill="url(#paint12_linear_20_562)" stroke-width="0.8" stroke="url(#paint13_linear_20_562)" />
+</g></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint84_linear_20_1646" x1="579" y1="1374" x2="579" y2="1394" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint85_linear_20_1646" x1="579" y1="1374" x2="579" y2="1394" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint86_linear_20_1646" x1="579" y1="1374" x2="579" y2="1394" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint87_linear_20_1646" x1="579" y1="1374" x2="579" y2="1390" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.12" />
+</linearGradient>
+</defs><g transform="translate(-579, -1372)"><path d="M597.8 1376H584.2C583.537 1376 583 1376.54 583 1377.2C583 1377.86 583.537 1378.4 584.2 1378.4H597.8C598.463 1378.4 599 1377.86 599 1377.2C599 1376.54 598.463 1376 597.8 1376Z" fill="url(#paint84_linear_20_1646)" />
+<path d="M597.8 1380.2H584.2C583.537 1380.2 583 1380.74 583 1381.4C583 1382.06 583.537 1382.6 584.2 1382.6H597.8C598.463 1382.6 599 1382.06 599 1381.4C599 1380.74 598.463 1380.2 597.8 1380.2Z" fill="url(#paint85_linear_20_1646)" />
+<path d="M583 1384.5H599V1392L591 1387.5L583 1392V1384.5Z" fill="url(#paint86_linear_20_1646)" stroke-width="0.8" stroke="url(#paint87_linear_20_1646)" />
+</g></svg>

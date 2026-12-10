@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint188_linear_20_562" x1="434" y1="541" x2="434" y2="561" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint189_linear_20_562" x1="434" y1="541" x2="434" y2="561" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint190_linear_20_562" x1="434" y1="541" x2="434" y2="555" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.1" />
+</linearGradient>
+</defs><g transform="translate(-434, -539)"><path opacity="0.5" d="M448.5 551.5C450.157 551.5 451.5 550.157 451.5 548.5C451.5 546.843 450.157 545.5 448.5 545.5C446.843 545.5 445.5 546.843 445.5 548.5C445.5 550.157 446.843 551.5 448.5 551.5Z" fill="url(#paint188_linear_20_562)" />
+<path d="M454.5 552.5C454.199 554.009 453.493 555.408 452.459 556.547C451.425 557.687 450.102 558.524 448.629 558.97C447.156 559.416 445.59 559.454 444.098 559.08C442.605 558.706 441.242 557.934 440.154 556.846C439.066 555.758 438.294 554.395 437.92 552.902C437.546 551.41 437.584 549.844 438.03 548.371C438.476 546.898 439.313 545.575 440.453 544.541C441.592 543.507 442.991 542.801 444.5 542.5C443.174 543.826 442.429 545.625 442.429 547.5C442.429 549.375 443.174 551.174 444.5 552.5C445.826 553.826 447.625 554.571 449.5 554.571C451.375 554.571 453.174 553.826 454.5 552.5Z" fill="url(#paint189_linear_20_562)" stroke-width="0.8" stroke="url(#paint190_linear_20_562)" />
+</g></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint113_linear_20_562" x1="534" y1="361" x2="534" y2="381" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint114_linear_20_562" x1="534" y1="361" x2="534" y2="375" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.1" />
+</linearGradient>
+<linearGradient id="paint115_linear_20_562" x1="534" y1="361" x2="534" y2="381" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint116_linear_20_562" x1="534" y1="361" x2="534" y2="381" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint117_linear_20_562" x1="534" y1="361" x2="534" y2="375" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.1" />
+</linearGradient>
+</defs><g transform="translate(-534, -359)"><path d="M546 367C547.381 367 548.5 365.881 548.5 364.5C548.5 363.119 547.381 362 546 362C544.619 362 543.5 363.119 543.5 364.5C543.5 365.881 544.619 367 546 367Z" fill="url(#paint113_linear_20_562)" stroke-width="0.7" stroke="url(#paint114_linear_20_562)" />
+<path d="M546 373.5C547.381 373.5 548.5 372.381 548.5 371C548.5 369.619 547.381 368.5 546 368.5C544.619 368.5 543.5 369.619 543.5 371C543.5 372.381 544.619 373.5 546 373.5Z" fill="url(#paint115_linear_20_562)" />
+<path d="M546 380C547.381 380 548.5 378.881 548.5 377.5C548.5 376.119 547.381 375 546 375C544.619 375 543.5 376.119 543.5 377.5C543.5 378.881 544.619 380 546 380Z" fill="url(#paint116_linear_20_562)" stroke-width="0.7" stroke="url(#paint117_linear_20_562)" />
+</g></svg>

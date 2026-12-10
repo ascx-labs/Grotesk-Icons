@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint134_linear_20_1646" x1="279" y1="1534" x2="279" y2="1554" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint135_linear_20_1646" x1="279" y1="1534" x2="279" y2="1554" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint136_linear_20_1646" x1="279" y1="1534" x2="279" y2="1550" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.12" />
+</linearGradient>
+<linearGradient id="paint137_linear_20_1646" x1="279" y1="1534" x2="279" y2="1554" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint138_linear_20_1646" x1="279" y1="1534" x2="279" y2="1550" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.12" />
+</linearGradient>
+</defs><g transform="translate(-279, -1532)"><path d="M291 1542.5C292.933 1542.5 294.5 1540.93 294.5 1539C294.5 1537.07 292.933 1535.5 291 1535.5C289.067 1535.5 287.5 1537.07 287.5 1539C287.5 1540.93 289.067 1542.5 291 1542.5Z" fill="url(#paint134_linear_20_1646)" />
+<path d="M285.8 1551.3C287.733 1551.3 289.3 1549.73 289.3 1547.8C289.3 1545.87 287.733 1544.3 285.8 1544.3C283.867 1544.3 282.3 1545.87 282.3 1547.8C282.3 1549.73 283.867 1551.3 285.8 1551.3Z" fill="url(#paint135_linear_20_1646)" stroke-width="0.75" stroke="url(#paint136_linear_20_1646)" />
+<path d="M296.2 1551.3C298.133 1551.3 299.7 1549.73 299.7 1547.8C299.7 1545.87 298.133 1544.3 296.2 1544.3C294.267 1544.3 292.7 1545.87 292.7 1547.8C292.7 1549.73 294.267 1551.3 296.2 1551.3Z" fill="url(#paint137_linear_20_1646)" stroke-width="0.75" stroke="url(#paint138_linear_20_1646)" />
+</g></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint108_linear_20_562" x1="434" y1="361" x2="434" y2="381" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint109_linear_20_562" x1="434" y1="361" x2="434" y2="375" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.1" />
+</linearGradient>
+<linearGradient id="paint110_linear_20_562" x1="434" y1="361" x2="434" y2="381" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint111_linear_20_562" x1="434" y1="361" x2="434" y2="381" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint112_linear_20_562" x1="434" y1="361" x2="434" y2="375" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.1" />
+</linearGradient>
+</defs><g transform="translate(-434, -359)"><path d="M439.5 373.5C440.881 373.5 442 372.381 442 371C442 369.619 440.881 368.5 439.5 368.5C438.119 368.5 437 369.619 437 371C437 372.381 438.119 373.5 439.5 373.5Z" fill="url(#paint108_linear_20_562)" stroke-width="0.7" stroke="url(#paint109_linear_20_562)" />
+<path d="M446 373.5C447.381 373.5 448.5 372.381 448.5 371C448.5 369.619 447.381 368.5 446 368.5C444.619 368.5 443.5 369.619 443.5 371C443.5 372.381 444.619 373.5 446 373.5Z" fill="url(#paint110_linear_20_562)" />
+<path d="M452.5 373.5C453.881 373.5 455 372.381 455 371C455 369.619 453.881 368.5 452.5 368.5C451.119 368.5 450 369.619 450 371C450 372.381 451.119 373.5 452.5 373.5Z" fill="url(#paint111_linear_20_562)" stroke-width="0.7" stroke="url(#paint112_linear_20_562)" />
+</g></svg>

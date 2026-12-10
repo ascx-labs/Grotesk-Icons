@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint54_linear_20_562" x1="919" y1="181" x2="919" y2="201" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint55_linear_20_562" x1="919" y1="181" x2="919" y2="195" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.1" />
+</linearGradient>
+<linearGradient id="paint56_linear_20_562" x1="919" y1="181" x2="919" y2="201" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+</defs><g transform="translate(-919, -179)"><path d="M937 183H925C923.343 183 922 184.343 922 186V196C922 197.657 923.343 199 925 199H937C938.657 199 940 197.657 940 196V186C940 184.343 938.657 183 937 183Z" fill="url(#paint54_linear_20_562)" stroke-width="0.75" stroke="url(#paint55_linear_20_562)" />
+<path d="M925 183H929V199H925C924.204 199 923.441 198.684 922.879 198.121C922.316 197.559 922 196.796 922 196V186C922 185.204 922.316 184.441 922.879 183.879C923.441 183.316 924.204 183 925 183Z" fill="url(#paint56_linear_20_562)" />
+</g></svg>

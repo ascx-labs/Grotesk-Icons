@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="paint174_linear_20_1646" x1="479" y1="1614" x2="479" y2="1634" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint175_linear_20_1646" x1="479" y1="1614" x2="479" y2="1630" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.12" />
+</linearGradient>
+<linearGradient id="paint176_linear_20_1646" x1="479" y1="1614" x2="479" y2="1634" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint177_linear_20_1646" x1="479" y1="1614" x2="479" y2="1634" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint178_linear_20_1646" x1="479" y1="1614" x2="479" y2="1634" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+</defs><g transform="translate(-479, -1612)"><path d="M499.5 1625.5C499.5 1628 497.5 1630 495 1630H486.5C484.3 1630 482.5 1628.2 482.5 1626V1619.5C482.5 1617 484.5 1615 487 1615H495C497.5 1615 499.5 1617 499.5 1619.5V1625.5Z" fill="url(#paint174_linear_20_1646)" stroke-width="0.8" stroke="url(#paint175_linear_20_1646)" />
+<path d="M488.2 1620.5C488.2 1619.95 487.752 1619.5 487.2 1619.5C486.648 1619.5 486.2 1619.95 486.2 1620.5V1625C486.2 1625.55 486.648 1626 487.2 1626C487.752 1626 488.2 1625.55 488.2 1625V1620.5Z" fill="url(#paint176_linear_20_1646)" />
+<path d="M492 1620.5C492 1619.95 491.552 1619.5 491 1619.5C490.448 1619.5 490 1619.95 490 1620.5V1624C490 1624.55 490.448 1625 491 1625C491.552 1625 492 1624.55 492 1624V1620.5Z" fill="url(#paint177_linear_20_1646)" />
+<path d="M495.8 1620.5C495.8 1619.95 495.352 1619.5 494.8 1619.5C494.248 1619.5 493.8 1619.95 493.8 1620.5V1623C493.8 1623.55 494.248 1624 494.8 1624C495.352 1624 495.8 1623.55 495.8 1623V1620.5Z" fill="url(#paint178_linear_20_1646)" />
+</g></svg>
