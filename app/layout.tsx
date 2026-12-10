@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Icons Library",
+  title: "Grotesk | Icons Library",
   description: "Vector icon library across outline, solid, tonal, and glass variants.",
 };
 

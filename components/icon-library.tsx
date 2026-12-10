@@ -80,11 +80,7 @@ export function IconLibrary({ icons }: IconLibraryProps) {
     });
   }, [icons, query, variant, category]);
 
-  const copyText = async (text: string, id: string) => {
-    await navigator.clipboard.writeText(text);
-    setCopiedId(id);
-    setTimeout(() => setCopiedId((prev) => (prev === id ? null : prev)), 1500);
-  };
+
 
   const downloadSvg = (icon: IconItem) => {
     const blob = new Blob([icon.svg], { type: "image/svg+xml" });
@@ -101,15 +97,18 @@ export function IconLibrary({ icons }: IconLibraryProps) {
       {/* Full-Height Left Sidebar */}
       <aside className="w-full lg:w-72 shrink-0 border-b lg:border-b-0 lg:border-r border-neutral-200 dark:border-neutral-800/80 bg-white/70 dark:bg-neutral-950/70 backdrop-blur-md">
         <div className="lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto p-6 flex flex-col gap-6">
-          <Link href="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
+          <Link
+            href="/"
+            className="flex items-center gap-3 hover:opacity-80 transition-opacity"
+          >
             <div className="h-9 w-9 rounded-lg bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 flex items-center justify-center font-mono text-sm font-bold">
               svg
             </div>
             <div>
-              <h1 className="text-base font-semibold tracking-tight">Icons Library</h1>
-              <p className="text-xs text-neutral-500 dark:text-neutral-400">
-                {icons.length} icons · 4 variants
-              </p>
+              <h1 className="text-base font-semibold tracking-tight">
+               Grotesk | Icons Library
+              </h1>
+
             </div>
           </Link>
 
@@ -133,7 +132,11 @@ export function IconLibrary({ icons }: IconLibraryProps) {
                     <motion.span
                       layoutId="variant-pill"
                       className="absolute inset-0 rounded-lg bg-neutral-900 dark:bg-white -z-0"
-                      transition={{ type: "spring", stiffness: 400, damping: 30 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 400,
+                        damping: 30,
+                      }}
                     />
                   )}
                   <span className="relative z-10">{v}</span>
@@ -162,7 +165,11 @@ export function IconLibrary({ icons }: IconLibraryProps) {
                     <motion.span
                       layoutId="category-pill"
                       className="absolute inset-0 rounded-lg bg-neutral-900 dark:bg-white -z-0"
-                      transition={{ type: "spring", stiffness: 400, damping: 30 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 400,
+                        damping: 30,
+                      }}
                     />
                   )}
                   <span className="relative z-10">{c}</span>
@@ -172,23 +179,6 @@ export function IconLibrary({ icons }: IconLibraryProps) {
           </div>
 
           {/* Size */}
-          <div>
-            <div className="flex items-center justify-between text-xs mb-2">
-              <span className="font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
-                Size
-              </span>
-              <span className="font-mono text-neutral-700 dark:text-neutral-300">{size}px</span>
-            </div>
-            <input
-              type="range"
-              min={16}
-              max={80}
-              step={2}
-              value={size}
-              onChange={(e) => setSize(Number(e.target.value))}
-              className="w-full accent-neutral-900 dark:accent-white"
-            />
-          </div>
 
           {/* Color */}
           <div>
@@ -208,7 +198,9 @@ export function IconLibrary({ icons }: IconLibraryProps) {
                   }`}
                   style={{
                     backgroundColor:
-                      preset.value === "currentColor" ? "#737373" : preset.value,
+                      preset.value === "currentColor"
+                        ? "#737373"
+                        : preset.value,
                   }}
                 />
               ))}
@@ -220,9 +212,25 @@ export function IconLibrary({ icons }: IconLibraryProps) {
       {/* Main Content */}
       <div className="flex-1 min-w-0 flex flex-col">
         <header className="sticky top-0 z-30 border-b border-neutral-200 dark:border-neutral-800/80 bg-neutral-50/80 dark:bg-neutral-950/80 backdrop-blur-md px-4 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-4">
-          <span className="text-xs text-neutral-500 dark:text-neutral-400">
-            Showing <strong className="text-neutral-900 dark:text-neutral-100">{filtered.length}</strong> icons
-          </span>
+          <div>
+            <div className="flex items-center justify-between text-xs mb-2">
+              <span className="font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
+                Size
+              </span>
+              <span className="font-mono text-neutral-700 dark:text-neutral-300">
+                {size}px
+              </span>
+            </div>
+            <input
+              type="range"
+              min={16}
+              max={80}
+              step={2}
+              value={size}
+              onChange={(e) => setSize(Number(e.target.value))}
+              className="w-full accent-neutral-900 dark:accent-white"
+            />
+          </div>
 
           <div className="relative w-full sm:w-80">
             <input
@@ -245,52 +253,36 @@ export function IconLibrary({ icons }: IconLibraryProps) {
         </header>
 
         <main className="flex-1 p-4 sm:p-8">
-
-        {filtered.length === 0 ? (
-          <div className="py-24 text-center text-neutral-500 dark:text-neutral-400">
-            No icons match &ldquo;{query}&rdquo;. Try clearing your filters.
-          </div>
-        ) : (
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            {filtered.map((icon) => {
-              const isCopied = copiedId === icon.id;
-              return (
-                <GuideCard
-                  key={icon.id}
-                  onClick={() => setSelected(icon)}
-                  className="cursor-pointer p-6 flex flex-col items-center justify-between gap-5 min-h-[200px]"
-                >
-                  <div className="flex items-center justify-center flex-1 w-full">
-                    <div
-                      className="flex items-center justify-center transition-transform duration-150 group-hover:scale-110"
-                      style={{ width: size, height: size, color }}
-                      dangerouslySetInnerHTML={{
-                        __html: icon.svg.replace(
-                          /<svg([^>]*)>/,
-                          `<svg$1 overflow="visible" style="display:block;width:${size}px;height:${size}px;overflow:visible">`
-                        ),
-                      }}
-                    />
-                  </div>
-                  <div className="w-full flex items-center justify-between gap-1">
-                    <span className="truncate text-[11px] font-mono text-neutral-600 dark:text-neutral-400">
-                      {icon.name}
-                    </span>
-                    <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        copyText(icon.svg, icon.id);
-                      }}
-                      className="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-medium bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-colors"
-                    >
-                      {isCopied ? "Copied" : "SVG"}
-                    </button>
-                  </div>
-                </GuideCard>
-              );
-            })}
-          </div>
-        )}
+          {filtered.length === 0 ? (
+            <div className="py-24 text-center text-neutral-500 dark:text-neutral-400">
+              No icons match &ldquo;{query}&rdquo;. Try clearing your filters.
+            </div>
+          ) : (
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              {filtered.map((icon) => {
+                return (
+                  <GuideCard
+                    key={icon.id}
+                    onClick={() => setSelected(icon)}
+                    className="cursor-pointer p-6 flex flex-col items-center justify-between gap-5 min-h-50"
+                  >
+                    <div className="flex items-center justify-center flex-1 w-full">
+                      <div
+                        className="flex items-center justify-center transition-transform duration-150 group-hover:scale-110"
+                        style={{ width: size, height: size, color }}
+                        dangerouslySetInnerHTML={{
+                          __html: icon.svg.replace(
+                            /<svg([^>]*)>/,
+                            `<svg$1 overflow="visible" style="display:block;width:${size}px;height:${size}px;overflow:visible">`,
+                          ),
+                        }}
+                      />
+                    </div>
+                  </GuideCard>
+                );
+              })}
+            </div>
+          )}
         </main>
       </div>
 
@@ -313,7 +305,9 @@ export function IconLibrary({ icons }: IconLibraryProps) {
             >
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <h2 className="text-lg font-semibold font-mono">{selected.rawName}</h2>
+                  <h2 className="text-lg font-semibold font-mono">
+                    {selected.rawName}
+                  </h2>
                   <div className="mt-1 flex items-center gap-2 text-xs">
                     <span className="rounded-md bg-neutral-100 dark:bg-neutral-800 px-2 py-0.5 capitalize">
                       {selected.variant}
@@ -337,7 +331,7 @@ export function IconLibrary({ icons }: IconLibraryProps) {
                   dangerouslySetInnerHTML={{
                     __html: selected.svg.replace(
                       /<svg([^>]*)>/,
-                      `<svg$1 overflow="visible" style="display:block;width:64px;height:64px;overflow:visible">`
+                      `<svg$1 overflow="visible" style="display:block;width:64px;height:64px;overflow:visible">`,
                     ),
                   }}
                 />
@@ -356,7 +350,9 @@ export function IconLibrary({ icons }: IconLibraryProps) {
                 </button>
                 <button
                   onClick={() => {
-                    navigator.clipboard.writeText(svgToJsx(selected.svg, selected.name));
+                    navigator.clipboard.writeText(
+                      svgToJsx(selected.svg, selected.name),
+                    );
                     setModalCopyMode("jsx");
                     setTimeout(() => setModalCopyMode(null), 1500);
                   }}

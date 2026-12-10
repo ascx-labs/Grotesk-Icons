@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getAllIcons } from "@/lib/icons";
 import { GuideCard } from "@/components/guide-card";
+import Image from "next/image";
 
 export default function HomePage() {
   const icons = getAllIcons();
@@ -15,7 +16,7 @@ export default function HomePage() {
             <div className="h-8 w-8 rounded-lg bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 flex items-center justify-center font-mono text-xs font-bold">
               svg
             </div>
-            <span className="font-semibold tracking-tight">Icons Library</span>
+            <span className="font-semibold tracking-tight">Grotesk | Icons </span>
           </Link>
           <nav className="flex items-center gap-4 text-sm">
             <Link
@@ -47,7 +48,7 @@ export default function HomePage() {
             href="/library"
             className="rounded-xl bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 px-6 py-3 text-sm font-semibold hover:opacity-90 transition-opacity"
           >
-            Open Icon Library →
+            Open Icon Library
           </Link>
         </div>
 
@@ -55,7 +56,7 @@ export default function HomePage() {
         <div className="mt-16 w-full grid grid-cols-3 sm:grid-cols-6 gap-3">
           {previewIcons.map((icon) => (
             <Link key={icon.id} href="/library">
-              <GuideCard className="p-6 flex flex-col items-center justify-center gap-3 min-h-[120px]">
+              <GuideCard className="p-6 flex flex-col items-center justify-center gap-3 min-h-50">
                 <div
                   className="flex items-center justify-center"
                   style={{ width: 32, height: 32 }}
@@ -66,9 +67,7 @@ export default function HomePage() {
                     ),
                   }}
                 />
-                <span className="text-xs font-mono text-neutral-500 dark:text-neutral-400 truncate max-w-full">
-                  {icon.name}
-                </span>
+
               </GuideCard>
             </Link>
           ))}
