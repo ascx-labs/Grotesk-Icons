@@ -30,7 +30,7 @@ function FilterGroup({ title, options, value, onChange, layoutId }: Readonly<{ t
     <h2 className="text-xs font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-2">{title}</h2>
     <div className="flex flex-wrap lg:flex-col gap-1">{options.map((option) => <button key={option} type="button" onClick={() => onChange(option)} aria-pressed={value === option} className={`relative px-3 py-2 rounded-lg capitalize text-xs font-medium text-left transition-colors ${value === option ? "text-white dark:text-neutral-900" : "text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800/60"}`}>
       {value === option && <motion.span layoutId={layoutId} className="absolute inset-0 rounded-lg bg-neutral-900 dark:bg-white z-0" transition={{ type: "spring", stiffness: 400, damping: 30 }} />}
-      <span className="relative z-10">{option}</span>
+      <span className="relative z-10">{option.replaceAll("-", " ")}</span>
     </button>)}</div>
   </section>;
 }

@@ -13,7 +13,7 @@ export interface IconItem {
   svg: string;
 }
 
-const VARIANTS = ["outline", "tonal", "glass"] as const;
+const VARIANTS = ["outline", "solid", "tonal", "glass"] as const;
 
 function cleanIconName(rawName: string): string {
   return rawName

@@ -1,6 +1,6 @@
 import categories from "@/lib/icon-categories.json";
 
-export const VARIANT_OPTIONS = ["outline", "tonal", "glass"] as const;
+export const VARIANT_OPTIONS = ["outline", "solid-tone", "tonal", "duotone", "glass"] as const;
 export const CATEGORY_OPTIONS = ["all", ...Object.keys(categories)];
 export const SIZE_OPTIONS = [24, 32, 48, 64, 80] as const;
 export const COLOR_PRESETS = [

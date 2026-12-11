@@ -23,6 +23,7 @@ export function getPreviewSvg(svg: string, color: string): string {
     .replace(/\bstroke="currentColor"/gi, `stroke="${color}"`)
     .replace(/\bfill="currentColor"/gi, `fill="${color}"`)
     .replace(/\b(stroke|fill)="(?:black|#000000|#000)"/gi, (_attribute, property: string) => `${property}="${color}"`);
+  colored = colored.replace(/stop-color="currentColor"/gi, `stop-color="${color}"`);
   // Tint gradient stops as well as flat paint, retaining shading and opacity.
   if (color !== "#ffffff" && /^#[\da-f]{6}$/i.test(color)) {
     const channels = [1, 3, 5].map((offset) => Number.parseInt(color.slice(offset, offset + 2), 16));
