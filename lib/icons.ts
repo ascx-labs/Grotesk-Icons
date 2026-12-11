@@ -13,7 +13,7 @@ export interface IconItem {
   svg: string;
 }
 
-const VARIANTS = ["outline", "solid", "tonal", "glass"] as const;
+const VARIANTS = ["outline", "solid", "tonal", "duotone", "glass", "pixelated", "dotted"] as const;
 
 function cleanIconName(rawName: string): string {
   return rawName
@@ -57,11 +57,6 @@ export function getAllIcons(): IconItem[] {
         });
         for (const id of emptyClipIds) {
           svg = svg.replaceAll(` clip-path="url(#${id})"`, "");
-        }
-        if (variant !== "glass") {
-          svg = svg
-            .replace(/stroke="(black|#000000|#000)"/gi, 'stroke="currentColor"')
-            .replace(/fill="(black|#000000|#000)"/gi, 'fill="currentColor"');
         }
         items.push({
           id: `${variant}/${category}/${rawName}`,

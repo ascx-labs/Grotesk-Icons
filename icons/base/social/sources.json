@@ -1,0 +1,70 @@
+{
+  "threads": {
+    "source": "https://svgl.app/library/threads.svg",
+    "category": "social-networks"
+  },
+  "x": {
+    "source": "https://svgl.app/library/x.svg",
+    "category": "social-networks"
+  },
+  "mastodon": {
+    "source": "https://svgl.app/library/mastodon.svg",
+    "category": "social-networks"
+  },
+  "discord": {
+    "source": "https://svgl.app/library/discord.svg",
+    "category": "messaging-meetings"
+  },
+  "slack": {
+    "source": "https://svgl.app/library/slack.svg",
+    "category": "messaging-meetings"
+  },
+  "zoom": {
+    "source": "https://svgl.app/library/zoom.svg",
+    "category": "messaging-meetings"
+  },
+  "notion": {
+    "source": "https://svgl.app/library/notion.svg",
+    "category": "design-productivity"
+  },
+  "gitlab": {
+    "source": "https://svgl.app/library/gitlab.svg",
+    "category": "developer-platforms"
+  },
+  "hashnode": {
+    "source": "https://svgl.app/library/hashnode.svg",
+    "category": "developer-platforms"
+  },
+  "patreon": {
+    "source": "https://svgl.app/library/patreon.svg",
+    "category": "publishing-creators"
+  },
+  "soundcloud": {
+    "source": "https://svgl.app/library/soundcloud-logo.svg",
+    "category": "streaming-gaming"
+  },
+  "xbox": {
+    "source": "https://svgl.app/library/xbox.svg",
+    "category": "streaming-gaming"
+  },
+  "stripe": {
+    "source": "https://svgl.app/library/stripe.svg",
+    "category": "payment-platforms"
+  },
+  "android": {
+    "source": "https://svgl.app/library/android-icon.svg",
+    "category": "technology-brands"
+  },
+  "google": {
+    "source": "https://svgl.app/library/google.svg",
+    "category": "technology-brands"
+  },
+  "playstation": {
+    "source": "https://svgl.app/library/playstation.svg",
+    "category": "streaming-gaming"
+  },
+  "dribbble": {
+    "source": "https://svgl.app/library/dribbble.svg",
+    "category": "design-productivity"
+  }
+}

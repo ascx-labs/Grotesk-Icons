@@ -51,9 +51,14 @@ python3 scripts/convert-icon.py icons/outline --output generated-icons --color '
 
 Outputs are written under `solid/`, `tonal/`, `duotone/`, and `glass/`. Existing outputs require
 `--force` to replace. Geometry, transforms, and viewBox are preserved.
-Solid fills closed shapes with opaque color while retaining open strokes.
+Solid fills standalone closed shapes with opaque color. Multi-part outlines retain their interior detail; more elaborate filled silhouettes require manual artwork.
 Tonal adds translucent fills to closed outlines; glass adds translucent gradients.
 These are automatic styling treatments, not reconstructions of the handcrafted
 source variants. Open strokes remain open; complex CSS-based SVGs may need cleanup.
 
-Duotone applies a diagonal split between translucent and opaque paint of the selected color.
+Duotone preserves outlines and shades a closed detail at 20% opacity. Open multi-part icons use a translucent secondary stroke. Detail selection is automatic; custom artwork may need manual selection.
+
+
+Pixelated uses a crisp 16×16 pixel grid. The converter uses measured masks for the included outline catalog; new source icons require a matching mask in scripts/pixelated-masks.json.
+
+Dotted traces the original geometry with round dots. The converter writes it to `dotted/` alongside the other variants.

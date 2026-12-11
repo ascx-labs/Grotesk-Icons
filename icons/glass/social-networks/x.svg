@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="375 1208 32 32" fill="none"><defs><linearGradient xmlns="http://www.w3.org/2000/svg" id="paint10_linear_20_1646" x1="379" y1="1214" x2="379" y2="1234" gradientUnits="userSpaceOnUse">
-<stop stop-color="#5B5B5E" />
-<stop offset="1" stop-color="#161617" />
-</linearGradient>
-<linearGradient xmlns="http://www.w3.org/2000/svg" id="paint11_linear_20_1646" x1="379" y1="1214" x2="379" y2="1234" gradientUnits="userSpaceOnUse">
-<stop stop-color="#E3E3E5" stop-opacity="0.72" />
-<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
-</linearGradient>
-</defs><path d="M383.5 1216.5L398.5 1231.5Z" fill="#475569"></path><path d="M383.5 1216.5L398.5 1231.5" stroke-width="3.6" stroke-linecap="round" stroke="url(#paint10_linear_20_1646)"></path><path d="M398.5 1216.5L383.5 1231.5Z" fill="#475569"></path><path d="M398.5 1216.5L383.5 1231.5" stroke-width="3.6" stroke-linecap="round" stroke="url(#paint11_linear_20_1646)"></path></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g transform="translate(4.26406 4) scale(0.0195599) translate(-0 -0)" mask="url(#brand-cutouts)"><path fill="url(#brand-glass)" d="M714.163 519.284 1160.89 0h-105.86L667.137 450.887 357.328 0H0l468.492 681.821L0 1226.37h105.866l409.625-476.152 327.181 476.152H1200L714.137 519.284h.026ZM569.165 687.828l-47.468-67.894-377.686-540.24h162.604l304.797 435.991 47.468 67.894 396.2 566.721H892.476L569.165 687.854v-.026Z" /></g><defs><mask id="brand-cutouts" maskUnits="userSpaceOnUse" x="0.0" y="0.0" width="1200.0" height="1227.0"><rect x="0.0" y="0.0" width="1200.0" height="1227.0" fill="white" /></mask><linearGradient id="brand-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity="0.9" /><stop offset="1" stop-color="currentColor" stop-opacity="0.3" /></linearGradient></defs></svg>

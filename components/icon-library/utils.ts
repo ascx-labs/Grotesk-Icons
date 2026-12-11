@@ -1,3 +1,5 @@
+import { ICON_GRADIENTS } from "@/lib/icon-gradients";
+
 export function toPascalCase(str: string): string {
   return str.split(/[^a-zA-Z0-9]+/).filter(Boolean).map((s) => s.charAt(0).toUpperCase() + s.slice(1)).join("") + "Icon";
 }
@@ -19,11 +21,27 @@ export function downloadSvg(icon: { svg: string; rawName: string }) {
 }
 
 export function getPreviewSvg(svg: string, color: string): string {
-  let colored = svg
+  const gradient = ICON_GRADIENTS[color];
+  if (gradient) {
+    const white = getPreviewSvg(svg, "#ffffff");
+    const root = white.match(/<svg\b[^>]*>/)?.[0];
+    const viewBox = white.match(/viewBox="([^"]+)"/)?.[1];
+    if (!root || !viewBox) return white;
+    const [x, y, width, height] = viewBox.trim().split(/[ ,]+/).map(Number);
+    let id = "preview-gradient";
+    while (white.includes(id)) id += "-1";
+    const content = white.slice(white.indexOf(root) + root.length, white.lastIndexOf("</svg>"));
+    return `${root}<defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${x}" y1="${y}" x2="${x + width}" y2="${y + height}"><stop stop-color="${gradient[0]}"/><stop offset="1" stop-color="${gradient[1]}"/></linearGradient><mask id="${id}-mask" maskUnits="userSpaceOnUse" x="${x}" y="${y}" width="${width}" height="${height}" style="mask-type:alpha">${content}</mask></defs><rect x="${x}" y="${y}" width="${width}" height="${height}" fill="url(#${id})" mask="url(#${id}-mask)"/></svg>`;
+  }
+  const masks: string[] = [];
+  const paintable = svg.replace(/<mask\b[\s\S]*?<\/mask>/gi, (mask) => {
+    masks.push(mask);
+    return `<!--icon-mask-${masks.length - 1}-->`;
+  });
+  let colored = paintable
     .replace(/\bstroke="currentColor"/gi, `stroke="${color}"`)
     .replace(/\bfill="currentColor"/gi, `fill="${color}"`)
     .replace(/\b(stroke|fill)="(?:black|#000000|#000)"/gi, (_attribute, property: string) => `${property}="${color}"`);
-  colored = colored.replace(/stop-color="currentColor"/gi, `stop-color="${color}"`);
   // Tint gradient stops as well as flat paint, retaining shading and opacity.
   if (color !== "#ffffff" && /^#[\da-f]{6}$/i.test(color)) {
     const channels = [1, 3, 5].map((offset) => Number.parseInt(color.slice(offset, offset + 2), 16));
@@ -34,5 +52,6 @@ export function getPreviewSvg(svg: string, color: string): string {
       return `stop-color="#${tinted}"`;
     });
   }
-  return colored;
+  colored = colored.replace(/stop-color="currentColor"/gi, `stop-color="${color}"`);
+  return colored.replace(/<!--icon-mask-(\d+)-->/g, (_match, index: string) => masks[Number(index)]);
 }
