@@ -1,7 +1,6 @@
 import { getAllIcons } from "@/lib/icons";
-import { IconLibrary } from "@/components/icon-library";
+import { IconLibraryClient } from "@/components/icon-library/client";
 
 export default function LibraryPage() {
-  const icons = getAllIcons();
-  return <IconLibrary icons={icons} />;
+  return <IconLibraryClient icons={getAllIcons()} />;
 }

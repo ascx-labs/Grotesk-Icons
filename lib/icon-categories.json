@@ -1,0 +1,23 @@
+{
+  "navigation": ["arrow-down","arrow-left","arrow-right","arrow-up","chevron-down","chevron-left","chevron-right","chevron-up","external-link","home","menu","more-h","more-v"],
+  "actions": ["check","close","copy","edit","filter","minus","plus","redo","refresh","search","sort","trash","undo"],
+  "files & storage": ["archive","clipboard","cloud","database","download","file","file-text","folder","save","upload"],
+  "communication": ["bell","bell-off","mail","message","phone","send","share"],
+  "media": ["camera","image","mic","pause","play","video","volume","volume-mute"],
+  "security & accounts": ["eye","eye-off","key","lock","login","logout","shield","shield-check","unlock","user","user-plus","users"],
+  "layout & settings": ["grid","list","maximize","minimize","settings","sidebar","sliders"],
+  "status & feedback": ["alert","check-circle","flag","help","info","thumbs-up","x-circle"],
+  "commerce & analytics": ["bag","cart","chart-bar","credit-card","pie-chart","tag","trending-up"],
+  "time & appearance": ["calendar","clock","moon","sparkles","sun"],
+  "places & connectivity": ["compass","globe","link","map-pin","wifi"],
+  "favorites": ["bookmark","heart","pin","star"],
+  "development": ["code","terminal"],
+  "social networks": ["facebook","instagram","linkedin","mastodon","pinterest","reddit","snapchat","threads","x"],
+  "messaging & meetings": ["discord","messenger","skype","slack","telegram","whatsapp","zoom"],
+  "design & productivity": ["asana","behance","dribbble","figma","notion","trello"],
+  "developer platforms": ["bitbucket","codepen","devto","github","gitlab","hackernews","hashnode","producthunt","stackoverflow"],
+  "publishing & creators": ["kickstarter","kofi","medium","patreon","substack"],
+  "streaming & gaming": ["playstation","soundcloud","spotify","steam","tiktok","twitch","vimeo","xbox","youtube"],
+  "payment platforms": ["paypal","stripe"],
+  "technology brands": ["android","apple","google"]
+}

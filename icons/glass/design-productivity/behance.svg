@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="275 1368.1 32 32" fill="none"><defs><linearGradient xmlns="http://www.w3.org/2000/svg" id="paint72_linear_20_1646" x1="279" y1="1374" x2="279" y2="1394" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient xmlns="http://www.w3.org/2000/svg" id="paint75_linear_20_1646" x1="279" y1="1374" x2="279" y2="1394" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient xmlns="http://www.w3.org/2000/svg" id="paint74_linear_20_1646" x1="279" y1="1374" x2="279" y2="1394" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient xmlns="http://www.w3.org/2000/svg" id="paint73_linear_20_1646" x1="279" y1="1374" x2="279" y2="1390" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.12" />
+</linearGradient>
+</defs><path d="M281.5 1378.5H287C287.663 1378.5 288.299 1378.76 288.768 1379.23C289.237 1379.7 289.5 1380.34 289.5 1381C289.5 1381.66 289.237 1382.3 288.768 1382.77C288.299 1383.24 287.663 1383.5 287 1383.5H281.5V1378.5ZM281.5 1383.5H287.5C288.229 1383.5 288.929 1383.79 289.445 1384.31C289.96 1384.82 290.25 1385.52 290.25 1386.25C290.25 1386.98 289.96 1387.68 289.445 1388.19C288.929 1388.71 288.229 1389 287.5 1389H281.5V1383.5Z" fill="url(#paint72_linear_20_1646)" stroke-width="0.8" stroke="url(#paint73_linear_20_1646)"></path><path d="M298.5 1378.2H294.5C293.948 1378.2 293.5 1378.65 293.5 1379.2C293.5 1379.75 293.948 1380.2 294.5 1380.2H298.5C299.052 1380.2 299.5 1379.75 299.5 1379.2C299.5 1378.65 299.052 1378.2 298.5 1378.2Z" fill="url(#paint74_linear_20_1646)"></path><path d="M293 1386.5H300.5C300.5 1385.51 300.105 1384.55 299.402 1383.85C298.698 1383.15 297.745 1382.75 296.75 1382.75C295.755 1382.75 294.802 1383.15 294.098 1383.85C293.395 1384.55 293 1385.51 293 1386.5ZM293 1386.5C293 1388.7 294.6 1390 296.8 1390C298.3 1390 299.5 1389.4 300 1388.5" stroke-width="2.2" stroke-linecap="round" stroke="url(#paint75_linear_20_1646)"></path></svg>

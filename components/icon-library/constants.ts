@@ -1,0 +1,13 @@
+import categories from "@/lib/icon-categories.json";
+
+export const VARIANT_OPTIONS = ["outline", "tonal", "glass"] as const;
+export const CATEGORY_OPTIONS = ["all", ...Object.keys(categories)];
+export const SIZE_OPTIONS = [24, 32, 48, 64, 80] as const;
+export const COLOR_PRESETS = [
+  { label: "Default", value: "currentColor" },
+  { label: "Sky", value: "#0ea5e9" },
+  { label: "Violet", value: "#8b5cf6" },
+  { label: "Emerald", value: "#10b981" },
+  { label: "Rose", value: "#f43f5e" },
+  { label: "Amber", value: "#f59e0b" },
+];

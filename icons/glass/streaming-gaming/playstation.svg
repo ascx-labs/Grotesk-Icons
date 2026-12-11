@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="278.815 1608 32 32" fill="none"><defs><linearGradient xmlns="http://www.w3.org/2000/svg" id="paint169_linear_20_1646" x1="279" y1="1614" x2="279" y2="1630" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.12" />
+</linearGradient>
+<linearGradient xmlns="http://www.w3.org/2000/svg" id="paint170_linear_20_1646" x1="279" y1="1614" x2="279" y2="1634" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient xmlns="http://www.w3.org/2000/svg" id="paint168_linear_20_1646" x1="279" y1="1614" x2="279" y2="1634" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+</defs><path d="M288.5 1631.5V1616.5L292.7 1618C294.5 1618.6 295.5 1619.8 295.5 1621.5C295.5 1623.2 294.3 1624.3 292.3 1624.7L288.5 1625.5" fill="url(#paint168_linear_20_1646)" stroke-width="0.8" stroke="url(#paint169_linear_20_1646)"></path><path d="M293.5 1628.5C296 1627.7 299.5 1627.5 300.7 1628.5C301.7 1629.3 300.9 1630.5 298.9 1630.7C296.9 1630.9 294.7 1630.2 293.5 1628.5Z" fill="url(#paint170_linear_20_1646)"></path></svg>

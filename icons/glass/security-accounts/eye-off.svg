@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="45 535 32 32" fill="none"><defs><linearGradient id="paint176_linear_20_562" x1="49" y1="541" x2="49" y2="561" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E3E3E5" stop-opacity="0.72" />
+<stop offset="1" stop-color="#BBBBC0" stop-opacity="0.58" />
+</linearGradient>
+<linearGradient id="paint178_linear_20_562" x1="49" y1="541" x2="49" y2="561" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B5B5E" />
+<stop offset="1" stop-color="#161617" />
+</linearGradient>
+<linearGradient id="paint177_linear_20_562" x1="49" y1="541" x2="49" y2="555" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95" />
+<stop offset="1" stop-color="white" stop-opacity="0.1" />
+</linearGradient>
+</defs><path d="M51 551C51 551 54.8 544.5 61 544.5C67.2 544.5 71 551 71 551C71 551 67.2 557.5 61 557.5C54.8 557.5 51 551 51 551Z" fill="url(#paint176_linear_20_562)" stroke-width="0.75" stroke="url(#paint177_linear_20_562)" /><path d="M53 543L69 559" stroke-width="3" stroke-linecap="round" stroke="url(#paint178_linear_20_562)" /></svg>
