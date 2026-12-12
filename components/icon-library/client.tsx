@@ -28,19 +28,28 @@ export function IconLibraryClient() {
   const searchRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    const controller = new AbortController();
-    fetch(`/api/icons?variant=${encodeURIComponent(variant)}`, { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw new Error("Unable to load icons");
-        return response.json() as Promise<IconItem[]>;
-      })
-      .then(setIcons)
-      .catch((error: unknown) => {
-        if (error instanceof DOMException && error.name === "AbortError") return;
+    const source = new EventSource(`/api/icons?variant=${encodeURIComponent(variant)}`);
+    let completed = false;
+
+    source.addEventListener("icon", (event) => {
+      const icon = JSON.parse((event as MessageEvent<string>).data) as IconItem;
+      setIcons((current) => current.some((currentIcon) => currentIcon.id === icon.id) ? current : [...current, icon]);
+      setLoading(false);
+    });
+    source.addEventListener("complete", () => {
+      completed = true;
+      setLoading(false);
+      source.close();
+    });
+    source.onerror = () => {
+      source.close();
+      if (!completed) {
+        setLoading(false);
         toast.error("Could not load icons. Please refresh and try again.");
-      })
-      .finally(() => setLoading(false));
-    return () => controller.abort();
+      }
+    };
+
+    return () => source.close();
   }, [variant]);
 
   useEffect(() => {
@@ -68,13 +77,17 @@ export function IconLibraryClient() {
     const requestedVariant = params.get("variant");
     const requestedCategory = params.get("category");
     const timer = window.setTimeout(() => {
-      if (requestedVariant) setVariant(requestedVariant);
+      if (requestedVariant && requestedVariant !== variant) {
+        setIcons([]);
+        setLoading(true);
+        setVariant(requestedVariant);
+      }
       if (requestedCategory && (requestedCategory === "all" || requestedCategory === "favorites" || Object.hasOwn(categoryNames, requestedCategory))) {
         if (requestedCategory === "favorites") setLiked(true); else setCategory(requestedCategory);
       }
     }, 0);
     return () => window.clearTimeout(timer);
-  }, []);
+  }, [variant]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -95,11 +108,10 @@ export function IconLibraryClient() {
 
   const filtered = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
-    const members = category === "all" ? null : new Set(categoryNames[category as keyof typeof categoryNames]);
     return icons.filter((icon) => {
       if (icon.variant !== variant) return false;
       if (liked && !favorites.has(icon.name)) return false;
-      if (members && !members.has(icon.name)) return false;
+      if (category !== "all" && icon.category !== category) return false;
       return !normalizedQuery || icon.name.toLowerCase().includes(normalizedQuery) || icon.rawName.toLowerCase().includes(normalizedQuery);
     });
   }, [icons, query, variant, category, liked, favorites]);
@@ -114,8 +126,8 @@ export function IconLibraryClient() {
       return next;
     })} mobileOpen={sidebarOpen} />
     <div className="flex min-h-0 min-w-0 flex-1 flex-col">
-      <IconLibraryToolbar variant={variant} onVariantChange={(nextVariant) => { if (nextVariant !== variant) { setLoading(true); setVariant(nextVariant); } }} color={color} onColorChange={setColor} size={size} onSizeChange={setSize} query={query} onQueryChange={setQuery} searchRef={searchRef} />
-      <main className="flex min-h-0 flex-1 p-2 sm:p-3"><div className="flex min-h-0 w-full overflow-hidden rounded-md border border-neutral-300 dark:border-neutral-600"><div className="min-h-0 w-full overflow-y-auto overscroll-contain p-3 sm:p-4">{loading ? <div className="py-24 text-center text-sm text-neutral-500 dark:text-neutral-400">Loading icons…</div> : <IconGrid icons={filtered} query={query} size={size} color={color} favorites={favorites} onToggleFavorite={toggleFavorite} onSelect={setSelected} />}</div></div></main>
+      <IconLibraryToolbar variant={variant} onVariantChange={(nextVariant) => { if (nextVariant !== variant) { setIcons([]); setLoading(true); setVariant(nextVariant); } }} color={color} onColorChange={setColor} size={size} onSizeChange={setSize} query={query} onQueryChange={setQuery} searchRef={searchRef} />
+      <main className="flex min-h-0 flex-1 p-2 sm:p-3"><div className="flex min-h-0 w-full overflow-hidden rounded-md border border-neutral-300 dark:border-neutral-600"><div className="min-h-0 w-full overflow-y-auto overscroll-contain p-3 sm:p-4">{loading && icons.length === 0 ? <div className="py-24 text-center text-sm text-neutral-500 dark:text-neutral-400">Loading icons…</div> : <><IconGrid icons={filtered} query={query} size={size} color={color} favorites={favorites} onToggleFavorite={toggleFavorite} onSelect={setSelected} />{loading ? <div className="py-4 text-center text-xs text-neutral-500 dark:text-neutral-400">Loading more icons…</div> : null}</>}</div></div></main>
     </div>
     </div>
     {selected ? <IconDetailModal icon={selected} color={color} onClose={() => setSelected(null)} /> : null}

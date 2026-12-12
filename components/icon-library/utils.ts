@@ -4,6 +4,12 @@ export function toPascalCase(str: string): string {
   return str.split(/[^a-zA-Z0-9]+/).filter(Boolean).map((s) => s.charAt(0).toUpperCase() + s.slice(1)).join("") + "Icon";
 }
 
+const SAFE_HEX_COLOR = /^#(?:[\da-f]{3,4}|[\da-f]{6}|[\da-f]{8})$/i;
+
+export function isSafeIconColor(color: string): boolean {
+  return color === "currentColor" || Boolean(ICON_GRADIENTS[color]) || SAFE_HEX_COLOR.test(color);
+}
+
 export function svgToJsx(svg: string, name: string): string {
   const componentName = toPascalCase(name);
   const jsxBody = svg.replace(/class=/g, "className=").replace(/stroke-width=/g, "strokeWidth=").replace(/stroke-linecap=/g, "strokeLinecap=").replace(/stroke-linejoin=/g, "strokeLinejoin=").replace(/fill-rule=/g, "fillRule=").replace(/clip-rule=/g, "clipRule=").replace(/clip-path=/g, "clipPath=");
@@ -21,7 +27,9 @@ export function downloadSvg(icon: { svg: string; rawName: string }) {
 }
 
 export function getPreviewSvg(svg: string, color: string): string {
-  const gradient = ICON_GRADIENTS[color];
+  // Keep every caller from turning a color value into an SVG attribute injection.
+  const safeColor = isSafeIconColor(color) ? color : "currentColor";
+  const gradient = ICON_GRADIENTS[safeColor];
   if (gradient) {
     const white = getPreviewSvg(svg, "#ffffff");
     const root = white.match(/<svg\b[^>]*>/)?.[0];
@@ -39,12 +47,12 @@ export function getPreviewSvg(svg: string, color: string): string {
     return `<!--icon-mask-${masks.length - 1}-->`;
   });
   let colored = paintable
-    .replace(/\bstroke="currentColor"/gi, `stroke="${color}"`)
-    .replace(/\bfill="currentColor"/gi, `fill="${color}"`)
-    .replace(/\b(stroke|fill)="(?:black|#000000|#000)"/gi, (_attribute, property: string) => `${property}="${color}"`);
+    .replace(/\bstroke="currentColor"/gi, `stroke="${safeColor}"`)
+    .replace(/\bfill="currentColor"/gi, `fill="${safeColor}"`)
+    .replace(/\b(stroke|fill)="(?:black|#000000|#000)"/gi, (_attribute, property: string) => `${property}="${safeColor}"`);
   // Tint gradient stops as well as flat paint, retaining shading and opacity.
-  if (color !== "#ffffff" && /^#[\da-f]{6}$/i.test(color)) {
-    const channels = [1, 3, 5].map((offset) => Number.parseInt(color.slice(offset, offset + 2), 16));
+  if (safeColor !== "#ffffff" && /^#[\da-f]{6}$/i.test(safeColor)) {
+    const channels = [1, 3, 5].map((offset) => Number.parseInt(safeColor.slice(offset, offset + 2), 16));
     colored = colored.replace(/\bstop-color="(#[\da-f]{6}|white|black)"/gi, (_attribute, original: string) => {
       const source = original.toLowerCase() === "white" ? "#ffffff" : original.toLowerCase() === "black" ? "#000000" : original;
       const brightness = [1, 3, 5].reduce((sum, offset) => sum + Number.parseInt(source.slice(offset, offset + 2), 16), 0) / (3 * 255);
@@ -52,7 +60,7 @@ export function getPreviewSvg(svg: string, color: string): string {
       return `stop-color="#${tinted}"`;
     });
   }
-  colored = colored.replace(/stop-color="currentColor"/gi, `stop-color="${color}"`);
+  colored = colored.replace(/stop-color="currentColor"/gi, `stop-color="${safeColor}"`);
   return colored.replace(/<!--icon-mask-(\d+)-->/g, (_match, index: string) => masks[Number(index)]);
 }
 

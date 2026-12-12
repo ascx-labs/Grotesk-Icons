@@ -1,8 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import categories from "./icon-categories.json";
-
-const categoryByName = new Map(Object.entries(categories).reverse().flatMap(([category, names]) => names.map((name) => [name, category] as const)));
+import { CATEGORY_BY_ICON_NAME } from "./icon-category-data";
 
 export interface IconItem {
   id: string;
@@ -24,13 +22,17 @@ function cleanIconName(rawName: string): string {
     .replace(/^icon-/, "");
 }
 
-export function getAllIcons(): IconItem[] {
+export function getAllIcons(variantFilter?: string): IconItem[] {
   const iconsRoot = path.join(process.cwd(), "icons");
   const items: IconItem[] = [];
+  const variants = variantFilter && VARIANTS.includes(variantFilter as (typeof VARIANTS)[number])
+    ? [variantFilter as (typeof VARIANTS)[number]]
+    : VARIANTS;
 
-  for (const variant of VARIANTS) {
+  for (const variant of variants) {
     const variantDir = path.join(iconsRoot, variant);
     if (!fs.existsSync(variantDir)) continue;
+    const seenNames = new Set<string>();
 
     const categories = fs
       .readdirSync(variantDir, { withFileTypes: true })
@@ -48,6 +50,9 @@ export function getAllIcons(): IconItem[] {
 
       for (const file of files) {
         const rawName = file.replace(/\.svg$/, "");
+        const name = cleanIconName(rawName);
+        if (seenNames.has(name)) continue;
+        seenNames.add(name);
         let svg = fs.readFileSync(path.join(catDir, file), "utf-8");
         // Some exports contain empty clipping paths that hide the entire icon.
         const emptyClipIds: string[] = [];
@@ -60,10 +65,10 @@ export function getAllIcons(): IconItem[] {
         }
         items.push({
           id: `${variant}/${category}/${rawName}`,
-          name: cleanIconName(rawName),
+          name,
           rawName,
           variant,
-          category: categoryByName.get(cleanIconName(rawName)) ?? category,
+          category: CATEGORY_BY_ICON_NAME[name] ?? category,
           svg,
         });
       }
