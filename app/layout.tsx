@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Grotesk | Icons Library",
-  description: "Vector icon library across outline, solid, tonal, and glass variants.",
+  description: "Vector icon library across outline, solid, tonal, and glass styles.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
