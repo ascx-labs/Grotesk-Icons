@@ -1,64 +1,150 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+<p align="center">
+  <img src="./app/opengraph-image.png" alt="Grotesk Icons library preview" />
+</p>
 
-First, run the development server:
+# GROTESK ICONS
+
+*A focused collection of crisp, customizable SVG icons for modern web products.*
+
+[![Live site](https://img.shields.io/badge/live-icon.razeev.com-8ad7eb?style=for-the-badge&logo=vercel&logoColor=D9E0EE&labelColor=1E202B)](https://icon.razeev.com)
+[![Last commit](https://img.shields.io/github/last-commit/ascx-labs/Grotesk-Icons?style=for-the-badge&logo=git&logoColor=D9E0EE&labelColor=1E202B&color=86dbd7)](https://github.com/ascx-labs/Grotesk-Icons/commits/main)
+
+**Built with:**
+
+![Next.js](https://img.shields.io/badge/Next.js-1E202B?style=for-the-badge&logo=nextdotjs&logoColor=ffffff)
+![React](https://img.shields.io/badge/React-1E202B?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E202B?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1E202B?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Motion](https://img.shields.io/badge/Motion-1E202B?style=for-the-badge&logo=framer&logoColor=ffffff)
+
+</div>
+
+## Overview
+
+Grotesk Icons is a browsable SVG icon library with live style, color, and size controls. It is built for designers and developers who want consistent icon language across a product, with React-ready exports and direct shadcn registry installation.
+
+## Features
+
+- **Seven visual styles** — Compare Outline, Solid, Tonal, Duotone, Glass, Pixelated, and Dotted treatments.
+- **Live customization** — Preview supported colors and sizes before copying or downloading an icon.
+- **React-ready exports** — Copy clean SVG markup or install an icon as a component.
+- **shadcn registry support** — Install an individual icon directly from `icon.razeev.com` with your preferred package manager.
+- **Categories and liked icons** — Browse the collection by category and save favorites locally in the browser.
+- **Streamed library loading** — Load icons progressively through the variant API instead of blocking on the complete collection.
+
+## Live site
+
+Browse the collection at [icon.razeev.com](https://icon.razeev.com).
+
+## Getting started
+
+### Prerequisites
+
+- Bun 1.4+
+- Node.js 20+ (used by the Next.js toolchain)
+
+### Setup
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/ascx-labs/Grotesk-Icons.git
+   ```
+
+2. **Enter the project directory**
+
+   ```bash
+   cd Grotesk-Icons
+   ```
+
+3. **Install dependencies**
+
+   ```bash
+   bun install
+   ```
+
+4. **Start the development server**
+
+   ```bash
+   bun dev
+   ```
+
+5. **Open the app**
+
+   Visit [http://localhost:3000](http://localhost:3000).
+
+### Production commands
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+bun run lint
+bun run build
+bun start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Install an icon with shadcn
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
-## Generate solid, tonal, duotone, and glass variants
-
-Convert one SVG:
+Choose an icon name and style, then run the command for your package manager. For example, to install the outline camera icon:
 
 ```bash
+# Bun
+bunx shadcn@latest add https://icon.razeev.com/r/camera?variant=outline
+
+# npm
+npx shadcn@latest add https://icon.razeev.com/r/camera?variant=outline
+
+# pnpm
+pnpm dlx shadcn@latest add https://icon.razeev.com/r/camera?variant=outline
+
+# Yarn
+yarn dlx shadcn@latest add https://icon.razeev.com/r/camera?variant=outline
+```
+
+The registry accepts `outline`, `solid`, `tonal`, `duotone`, `glass`, `pixelated`, and `dotted` variants. Generated components are written to `components/icons/` by shadcn.
+
+## Icon generation
+
+The conversion script creates style treatments from an SVG source while preserving its geometry and `viewBox`.
+
+```bash
+# Convert one source icon
 python3 scripts/convert-icon.py icons/outline/navigation/arrow-up.svg --output generated-icons
-```
 
-Convert a folder while preserving its category subfolders:
-
-```bash
+# Convert a folder and preserve category directories
 python3 scripts/convert-icon.py icons/outline --output generated-icons --color '#38bdf8'
 ```
 
-Outputs are written under `solid/`, `tonal/`, `duotone/`, and `glass/`. Existing outputs require
-`--force` to replace. Geometry, transforms, and viewBox are preserved.
-Solid fills standalone closed shapes with opaque color. Multi-part outlines retain their interior detail; more elaborate filled silhouettes require manual artwork.
-Tonal adds translucent fills to closed outlines; glass adds translucent gradients.
-These are automatic styling treatments, not reconstructions of the handcrafted
-source variants. Open strokes remain open; complex CSS-based SVGs may need cleanup.
+Generated output includes Solid, Tonal, Duotone, Glass, Pixelated, and Dotted treatments. Existing files require `--force` to be replaced. Pixelated conversion uses the masks in `scripts/pixelated-masks.json`; new source icons may need a matching mask.
 
-Duotone preserves outlines and shades a closed detail at 20% opacity. Open multi-part icons use a translucent secondary stroke. Detail selection is automatic; custom artwork may need manual selection.
+## Project structure
 
+- `app/` — Next.js routes, homepage, library, docs, and icon registry endpoint.
+- `components/` — Navigation, hero, library controls, modal, and shared UI.
+- `icons/` — Source and generated SVG assets grouped by style and category.
+- `lib/icons.ts` — Filesystem-backed icon catalog loader and normalization.
+- `scripts/` — Icon extraction and style-conversion utilities.
 
-Pixelated uses a crisp 16×16 pixel grid. The converter uses measured masks for the included outline catalog; new source icons require a matching mask in scripts/pixelated-masks.json.
+## Registry endpoint
 
-Dotted traces the original geometry with round dots. The converter writes it to `dotted/` alongside the other variants.
+The browser library streams one style at a time from:
+
+```text
+GET https://icon.razeev.com/api/icons?variant=outline
+```
+
+Individual shadcn registry items are available at:
+
+```text
+GET https://icon.razeev.com/r/{icon-name}?variant=outline&color=%230ea5e9&size=96
+```
+
+Supported sizes are integers from 1 to 1024. Colors accept `currentColor`, safe hexadecimal values, and the built-in gradient names.
+
+## Contributing
+
+Keep new SVGs inside the appropriate style and category directory, use descriptive lowercase filenames, and run the lint check before opening a pull request.
+
+```bash
+bun run lint
+```
