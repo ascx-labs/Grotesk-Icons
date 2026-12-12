@@ -23,7 +23,7 @@ def convert(source, variant, color):
             if tag(node) in SHAPES:
                 styles = dict(re.findall(r"([\w-]+)\s*:\s*([^;]+)", node.get("style", "")))
                 properties = {
-                    "fill": "none", "stroke": color, "stroke-width": "1.5",
+                    "fill": "none", "stroke": color, "stroke-width": "1.25",
                     "stroke-linecap": "round", "stroke-linejoin": "round",
                     "stroke-dasharray": "0 3", "stroke-dashoffset": "0"
                 }
@@ -203,6 +203,8 @@ def main():
     files = sorted(args.input.rglob("*.svg")) if args.input.is_dir() else [args.input]
     if not files:
         parser.error("No SVG files found")
+    catalog = Path(__file__).resolve().parents[1] / "icons"
+    custom = json.loads((catalog / "base/social/sources.json").read_text())
     planned = []
     for file in files:
         root = ET.parse(file).getroot()
@@ -215,7 +217,13 @@ def main():
                 parser.error(f"Already exists: {target}; use --force to replace")
             if target.resolve() == file.resolve():
                 parser.error("Output must not overwrite the input SVG")
-            planned.append((target, convert(root, variant, args.color)))
+            if file.stem in custom and file.resolve() == catalog / "outline" / custom[file.stem]["category"] / file.name:
+                artwork = catalog / variant / custom[file.stem]["category"] / file.name
+                if target.resolve() == artwork:
+                    continue
+                planned.append((target, artwork.read_text().replace("currentColor", args.color)))
+            else:
+                planned.append((target, convert(root, variant, args.color)))
     for target, svg in planned:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(svg)

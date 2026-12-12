@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { getAllIcons } from "@/lib/icons";
 import { GuideCard } from "@/components/guide-card";
-import Image from "next/image";
 
 export default function HomePage() {
   const icons = getAllIcons();

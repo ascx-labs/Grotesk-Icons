@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import categoryNames from "@/lib/icon-categories.json";
 import type { IconItem } from "@/lib/icons";
 import { IconDetailModal } from "./icon-detail-modal";
 import { IconGrid } from "./icon-grid";
@@ -31,9 +32,10 @@ export function IconLibraryClient({ icons }: { icons: IconItem[] }) {
 
   const filtered = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
+    const members = category === "all" ? null : new Set(categoryNames[category as keyof typeof categoryNames]);
     return icons.filter((icon) => {
       if (icon.variant !== variant) return false;
-      if (category !== "all" && icon.category !== category) return false;
+      if (members && !members.has(icon.name)) return false;
       return !normalizedQuery || icon.name.toLowerCase().includes(normalizedQuery) || icon.rawName.toLowerCase().includes(normalizedQuery);
     });
   }, [icons, query, variant, category]);

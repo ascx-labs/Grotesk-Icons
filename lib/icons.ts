@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import categories from "./icon-categories.json";
 
-const categoryByName = new Map(Object.entries(categories).flatMap(([category, names]) => names.map((name) => [name, category] as const)));
+const categoryByName = new Map(Object.entries(categories).reverse().flatMap(([category, names]) => names.map((name) => [name, category] as const)));
 
 export interface IconItem {
   id: string;

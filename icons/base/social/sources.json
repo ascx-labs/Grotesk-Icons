@@ -66,5 +66,917 @@
   "dribbble": {
     "source": "https://svgl.app/library/dribbble.svg",
     "category": "design-productivity"
+  },
+  "bluesky": {
+    "source": "https://svgl.app/library/bluesky.svg",
+    "category": "social-networks"
+  },
+  "vercel": {
+    "source": "https://svgl.app/library/vercel.svg",
+    "category": "developer-platforms"
+  },
+  "docker": {
+    "source": "https://svgl.app/library/docker.svg",
+    "category": "developer-platforms"
+  },
+  "railway": {
+    "source": "https://svgl.app/library/railway.svg",
+    "category": "developer-platforms"
+  },
+  "supabase": {
+    "source": "https://svgl.app/library/supabase.svg",
+    "category": "developer-platforms"
+  },
+  "framer": {
+    "source": "https://svgl.app/library/framer.svg",
+    "category": "design-productivity"
+  },
+  "linear": {
+    "source": "https://svgl.app/library/linear.svg",
+    "category": "design-productivity"
+  },
+  "openai": {
+    "source": "https://svgl.app/library/openai.svg",
+    "category": "ai"
+  },
+  "airbnb": {
+    "source": "https://svgl.app/library/airbnb.svg",
+    "category": "technology-brands"
+  },
+  "rust": {
+    "source": "https://svgl.app/library/rust.svg",
+    "category": "development"
+  },
+  "apple": {
+    "source": "https://svgl.app/library/apple.svg",
+    "category": "technology-brands"
+  },
+  "devin": {
+    "source": "https://svgl.app/library/devin.svg",
+    "category": "ai"
+  },
+  "fx": {
+    "source": "https://svgl.app/library/fx.svg",
+    "category": "ai"
+  },
+  "jcode": {
+    "source": "https://svgl.app/library/jcode-light.svg",
+    "category": "ai"
+  },
+  "kiro": {
+    "source": "https://svgl.app/library/kiro.svg",
+    "category": "ai"
+  },
+  "muse": {
+    "source": "https://svgl.app/library/muse.svg",
+    "category": "ai"
+  },
+  "claude-code": {
+    "source": "https://svgl.app/library/claude-code.svg",
+    "category": "ai"
+  },
+  "pi": {
+    "source": "https://svgl.app/library/pi.svg",
+    "category": "ai"
+  },
+  "pi-alt": {
+    "source": "https://svgl.app/library/pi-light.svg",
+    "category": "ai"
+  },
+  "radius": {
+    "source": "https://svgl.app/library/radius.svg",
+    "category": "ai"
+  },
+  "radius-alt": {
+    "source": "https://svgl.app/library/radius-light.svg",
+    "category": "ai"
+  },
+  "zaia-endless": {
+    "source": "https://svgl.app/library/zaia-endless.svg",
+    "category": "ai"
+  },
+  "langchain": {
+    "source": "https://svgl.app/library/langchain-logo.svg",
+    "category": "ai"
+  },
+  "granola": {
+    "source": "https://svgl.app/library/granola-light.svg",
+    "category": "ai"
+  },
+  "nvidia": {
+    "source": "https://svgl.app/library/nvidia-icon-light.svg",
+    "category": "ai"
+  },
+  "kimi": {
+    "source": "https://svgl.app/library/kimi-icon.svg",
+    "category": "ai"
+  },
+  "windsurf": {
+    "source": "https://svgl.app/library/windsurf-light.svg",
+    "category": "ai"
+  },
+  "amazon-q": {
+    "source": "https://svgl.app/library/amazon-q.svg",
+    "category": "ai"
+  },
+  "together-ai": {
+    "source": "https://svgl.app/library/togetherai_light.svg",
+    "category": "ai"
+  },
+  "suno": {
+    "source": "https://svgl.app/library/suno.svg",
+    "category": "ai"
+  },
+  "groq": {
+    "source": "https://svgl.app/library/groq.svg",
+    "category": "ai"
+  },
+  "cohere": {
+    "source": "https://svgl.app/library/cohere.svg",
+    "category": "ai"
+  },
+  "ollama": {
+    "source": "https://svgl.app/library/ollama_light.svg",
+    "category": "ai"
+  },
+  "basewell": {
+    "source": "https://svgl.app/library/basewell.svg",
+    "category": "ai"
+  },
+  "locofy": {
+    "source": "https://svgl.app/library/locofy.svg",
+    "category": "ai"
+  },
+  "runway": {
+    "source": "https://svgl.app/library/runway.svg",
+    "category": "ai"
+  },
+  "buildship": {
+    "source": "https://svgl.app/library/buildship.svg",
+    "category": "ai"
+  },
+  "grok": {
+    "source": "https://svgl.app/library/grok-light.svg",
+    "category": "ai"
+  },
+  "microsoft-copilot": {
+    "source": "https://svgl.app/library/microsoft-copilot.svg",
+    "category": "ai"
+  },
+  "microsoft-designer": {
+    "source": "https://svgl.app/library/microsoft-designer.svg",
+    "category": "ai"
+  },
+  "microsoft-editor": {
+    "source": "https://svgl.app/library/microsoft-editor.svg",
+    "category": "ai"
+  },
+  "codium": {
+    "source": "https://svgl.app/library/codium.svg",
+    "category": "ai"
+  },
+  "cody": {
+    "source": "https://svgl.app/library/cody.svg",
+    "category": "ai"
+  },
+  "sourcegraph": {
+    "source": "https://svgl.app/library/sourcegraph.svg",
+    "category": "ai"
+  },
+  "perplexity-ai": {
+    "source": "https://svgl.app/library/perplexity.svg",
+    "category": "ai"
+  },
+  "stability-ai": {
+    "source": "https://svgl.app/library/stability-ai.svg",
+    "category": "ai"
+  },
+  "google-palm": {
+    "source": "https://svgl.app/library/google-palm.svg",
+    "category": "ai"
+  },
+  "midday": {
+    "source": "https://svgl.app/library/midday.svg",
+    "category": "ai"
+  },
+  "replicate": {
+    "source": "https://svgl.app/library/replicate_light.svg",
+    "category": "ai"
+  },
+  "mistral-ai": {
+    "source": "https://svgl.app/library/mistral-ai_logo.svg",
+    "category": "ai"
+  },
+  "hugging-face": {
+    "source": "https://svgl.app/library/hugging_face.svg",
+    "category": "ai"
+  },
+  "manifest": {
+    "source": "https://svgl.app/library/manifest.svg",
+    "category": "ai"
+  },
+  "hume-ai": {
+    "source": "https://svgl.app/library/hume-ai.svg",
+    "category": "ai"
+  },
+  "poper": {
+    "source": "https://svgl.app/library/poper.svg",
+    "category": "ai"
+  },
+  "eve": {
+    "source": "https://svgl.app/library/eve-light.svg",
+    "category": "ai"
+  },
+  "claude-ai": {
+    "source": "https://svgl.app/library/claude-ai-icon.svg",
+    "category": "ai"
+  },
+  "deepseek": {
+    "source": "https://svgl.app/library/deepseek.svg",
+    "category": "ai"
+  },
+  "open-webui": {
+    "source": "https://svgl.app/library/openwebui.svg",
+    "category": "ai"
+  },
+  "model-context-protocol": {
+    "source": "https://svgl.app/library/model-context-protocol-light.svg",
+    "category": "ai"
+  },
+  "gemini": {
+    "source": "https://svgl.app/library/gemini.svg",
+    "category": "ai"
+  },
+  "xai": {
+    "source": "https://svgl.app/library/xai_light.svg",
+    "category": "ai"
+  },
+  "qwen": {
+    "source": "https://svgl.app/library/qwen_light.svg",
+    "category": "ai"
+  },
+  "inflection-ai": {
+    "source": "https://svgl.app/library/inflectionai_light.svg",
+    "category": "ai"
+  },
+  "anthropic": {
+    "source": "https://svgl.app/library/anthropic_black.svg",
+    "category": "ai"
+  },
+  "replit": {
+    "source": "https://svgl.app/library/replit.svg",
+    "category": "ai"
+  },
+  "firebase-studio": {
+    "source": "https://svgl.app/library/firebase-studio.svg",
+    "category": "ai"
+  },
+  "lovable": {
+    "source": "https://svgl.app/library/lovable.svg",
+    "category": "ai"
+  },
+  "mocha": {
+    "source": "https://svgl.app/library/mocha-light.svg",
+    "category": "ai"
+  },
+  "openrouter": {
+    "source": "https://svgl.app/library/openrouter_light.svg",
+    "category": "ai"
+  },
+  "n8n": {
+    "source": "https://svgl.app/library/n8n.svg",
+    "category": "ai"
+  },
+  "kilo-code": {
+    "source": "https://svgl.app/library/kilocode-light.svg",
+    "category": "ai"
+  },
+  "qdrant": {
+    "source": "https://svgl.app/library/qdrant-icon-light.svg",
+    "category": "ai"
+  },
+  "intlayer": {
+    "source": "https://svgl.app/library/intlayer-light.svg",
+    "category": "ai"
+  },
+  "goil": {
+    "source": "https://svgl.app/library/goil.svg",
+    "category": "ai"
+  },
+  "tembo": {
+    "source": "https://svgl.app/library/tembo.svg",
+    "category": "ai"
+  },
+  "firecrawl": {
+    "source": "https://svgl.app/library/firecrawl.svg",
+    "category": "ai"
+  },
+  "midjourney": {
+    "source": "https://svgl.app/library/midjourney.svg",
+    "category": "ai"
+  },
+  "manus": {
+    "source": "https://svgl.app/library/manus.svg",
+    "category": "ai"
+  },
+  "glide": {
+    "source": "https://svgl.app/library/glide_light.svg",
+    "category": "ai"
+  },
+  "opencode": {
+    "source": "https://svgl.app/library/opencode.svg",
+    "category": "ai"
+  },
+  "openclaw": {
+    "source": "https://svgl.app/library/openclaw.svg",
+    "category": "ai"
+  },
+  "xata": {
+    "source": "https://svgl.app/library/xata.svg",
+    "category": "ai"
+  },
+  "orshot": {
+    "source": "https://svgl.app/library/orshot.svg",
+    "category": "ai"
+  },
+  "codex": {
+    "source": "https://svgl.app/library/codex_light.svg",
+    "category": "ai"
+  },
+  "conductor": {
+    "source": "https://svgl.app/library/conductor_light.svg",
+    "category": "ai"
+  },
+  "leedlime": {
+    "source": "https://svgl.app/library/leedlime.svg",
+    "category": "ai"
+  },
+  "cerebras": {
+    "source": "https://svgl.app/library/cerebras-dark.svg",
+    "category": "ai"
+  },
+  "mastra": {
+    "source": "https://svgl.app/library/mastra-icon-light.svg",
+    "category": "ai"
+  },
+  "typesafe-ai": {
+    "source": "https://svgl.app/library/typesafe-ai-light.svg",
+    "category": "ai"
+  },
+  "amux-ai": {
+    "source": "https://svgl.app/library/amux-ai-light.svg",
+    "category": "ai"
+  },
+  "jwt": {
+    "source": "https://svgl.app/library/jwt.svg",
+    "category": "authentication"
+  },
+  "workos": {
+    "source": "https://svgl.app/library/workos.svg",
+    "category": "authentication"
+  },
+  "twilio": {
+    "source": "https://svgl.app/library/twilio.svg",
+    "category": "authentication"
+  },
+  "authy": {
+    "source": "https://svgl.app/library/authy.svg",
+    "category": "authentication"
+  },
+  "auth0": {
+    "source": "https://svgl.app/library/auth0.svg",
+    "category": "authentication"
+  },
+  "auth-js": {
+    "source": "https://svgl.app/library/authjs.svg",
+    "category": "authentication"
+  },
+  "bitwarden": {
+    "source": "https://svgl.app/library/bitwarden.svg",
+    "category": "authentication"
+  },
+  "keycloak": {
+    "source": "https://svgl.app/library/keycloak.svg",
+    "category": "authentication"
+  },
+  "better-auth": {
+    "source": "https://svgl.app/library/better-auth_light.svg",
+    "category": "authentication"
+  },
+  "clerk": {
+    "source": "https://svgl.app/library/clerk-icon-light.svg",
+    "category": "authentication"
+  },
+  "plausible-analytics": {
+    "source": "https://svgl.app/library/plausible.svg",
+    "category": "analytics"
+  },
+  "captivate-prime": {
+    "source": "https://svgl.app/library/captivate-prime.svg",
+    "category": "analytics"
+  },
+  "experience-platform": {
+    "source": "https://svgl.app/library/experience-platform.svg",
+    "category": "analytics"
+  },
+  "apache-kafka": {
+    "source": "https://svgl.app/library/apache-kafka-light.svg",
+    "category": "analytics"
+  },
+  "plainsignal": {
+    "source": "https://svgl.app/library/plainsignal.svg",
+    "category": "analytics"
+  },
+  "soldera": {
+    "source": "https://svgl.app/library/soldera-icon-light.svg",
+    "category": "analytics"
+  },
+  "bklit": {
+    "source": "https://svgl.app/library/bklit-light.svg",
+    "category": "analytics"
+  },
+  "retain": {
+    "source": "https://svgl.app/library/retain-light.svg",
+    "category": "analytics"
+  },
+  "ivy-framework": {
+    "source": "https://svgl.app/library/ivy-framework.svg",
+    "category": "framework"
+  },
+  "vue": {
+    "source": "https://svgl.app/library/vue.svg",
+    "category": "framework"
+  },
+  "nuxt": {
+    "source": "https://svgl.app/library/nuxt.svg",
+    "category": "framework"
+  },
+  "bootstrap": {
+    "source": "https://svgl.app/library/bootstrap.svg",
+    "category": "framework"
+  },
+  "gatsby": {
+    "source": "https://svgl.app/library/gatsby.svg",
+    "category": "framework"
+  },
+  "tailwind-css": {
+    "source": "https://svgl.app/library/tailwindcss.svg",
+    "category": "framework"
+  },
+  "angular": {
+    "source": "https://svgl.app/library/angular.svg",
+    "category": "framework"
+  },
+  "blitz": {
+    "source": "https://svgl.app/library/blitzjs.svg",
+    "category": "framework"
+  },
+  "astro": {
+    "source": "https://svgl.app/library/astro-icon-light.svg",
+    "category": "framework"
+  },
+  "solidjs": {
+    "source": "https://svgl.app/library/solidjs.svg",
+    "category": "framework"
+  },
+  "moon-framework": {
+    "source": "https://svgl.app/library/moon.svg",
+    "category": "framework"
+  },
+  "express-js": {
+    "source": "https://svgl.app/library/expressjs.svg",
+    "category": "framework"
+  },
+  "fastify": {
+    "source": "https://svgl.app/library/fastify.svg",
+    "category": "framework"
+  },
+  "qwik": {
+    "source": "https://svgl.app/library/qwik.svg",
+    "category": "framework"
+  },
+  "nestjs": {
+    "source": "https://svgl.app/library/nestjs.svg",
+    "category": "framework"
+  },
+  "playwright": {
+    "source": "https://svgl.app/library/playwright.svg",
+    "category": "framework"
+  },
+  "ember": {
+    "source": "https://svgl.app/library/ember.svg",
+    "category": "framework"
+  },
+  "flutter": {
+    "source": "https://svgl.app/library/flutter.svg",
+    "category": "framework"
+  },
+  "fresh": {
+    "source": "https://svgl.app/library/fresh.svg",
+    "category": "framework"
+  },
+  "jasmine": {
+    "source": "https://svgl.app/library/jasmine.svg",
+    "category": "framework"
+  },
+  "jest": {
+    "source": "https://svgl.app/library/jest.svg",
+    "category": "framework"
+  },
+  "krakenjs": {
+    "source": "https://svgl.app/library/krakenjs.svg",
+    "category": "framework"
+  },
+  "laravel": {
+    "source": "https://svgl.app/library/laravel.svg",
+    "category": "framework"
+  },
+  "material-ui": {
+    "source": "https://svgl.app/library/materialui.svg",
+    "category": "framework"
+  },
+  "pm2": {
+    "source": "https://svgl.app/library/pm2.svg",
+    "category": "framework"
+  },
+  "react-query": {
+    "source": "https://svgl.app/library/reactquery.svg",
+    "category": "framework"
+  },
+  "redwoodjs": {
+    "source": "https://svgl.app/library/redwoodjs.svg",
+    "category": "framework"
+  },
+  "sequelize": {
+    "source": "https://svgl.app/library/sequelize.svg",
+    "category": "framework"
+  },
+  "stimulus": {
+    "source": "https://svgl.app/library/stimulus.svg",
+    "category": "framework"
+  },
+  "windicss": {
+    "source": "https://svgl.app/library/windicss.svg",
+    "category": "framework"
+  },
+  "hugo": {
+    "source": "https://svgl.app/library/hugo.svg",
+    "category": "framework"
+  },
+  "hono": {
+    "source": "https://svgl.app/library/hono.svg",
+    "category": "framework"
+  },
+  "fastapi": {
+    "source": "https://svgl.app/library/fastapi.svg",
+    "category": "framework"
+  },
+  "crossplane": {
+    "source": "https://svgl.app/library/crossplane.svg",
+    "category": "framework"
+  },
+  "remotion": {
+    "source": "https://svgl.app/library/remotion.svg",
+    "category": "framework"
+  },
+  "sst": {
+    "source": "https://svgl.app/library/sst.svg",
+    "category": "framework"
+  },
+  "django": {
+    "source": "https://svgl.app/library/django.svg",
+    "category": "framework"
+  },
+  "cypress": {
+    "source": "https://svgl.app/library/cypress.svg",
+    "category": "framework"
+  },
+  "spring": {
+    "source": "https://svgl.app/library/spring.svg",
+    "category": "framework"
+  },
+  "remix": {
+    "source": "https://svgl.app/library/remix_light.svg",
+    "category": "framework"
+  },
+  "flask": {
+    "source": "https://svgl.app/library/flask-light.svg",
+    "category": "framework"
+  },
+  "elysiajs": {
+    "source": "https://svgl.app/library/elysiajs.svg",
+    "category": "framework"
+  },
+  "refine": {
+    "source": "https://svgl.app/library/refine_dark.svg",
+    "category": "framework"
+  },
+  "next-js": {
+    "source": "https://svgl.app/library/nextjs_icon_dark.svg",
+    "category": "framework"
+  },
+  "flowbite": {
+    "source": "https://svgl.app/library/flowbite.svg",
+    "category": "framework"
+  },
+  "t3-stack": {
+    "source": "https://svgl.app/library/t3-dark.svg",
+    "category": "framework"
+  },
+  "trpc": {
+    "source": "https://svgl.app/library/trpc.svg",
+    "category": "framework"
+  },
+  "microsoft-net": {
+    "source": "https://svgl.app/library/dotnet.svg",
+    "category": "framework"
+  },
+  "vitest": {
+    "source": "https://svgl.app/library/vitest.svg",
+    "category": "framework"
+  },
+  "mercado-pago": {
+    "source": "https://svgl.app/library/mercado-pago.svg",
+    "category": "payment"
+  },
+  "leap-wallet": {
+    "source": "https://svgl.app/library/leap-wallet.svg",
+    "category": "payment"
+  },
+  "polar": {
+    "source": "https://svgl.app/library/polar-sh_light.svg",
+    "category": "payment"
+  },
+  "dodo-payments": {
+    "source": "https://svgl.app/library/dodo-payments.svg",
+    "category": "payment"
+  },
+  "formance": {
+    "source": "https://svgl.app/library/formance-light.svg",
+    "category": "payment"
+  },
+  "abacatepay": {
+    "source": "https://svgl.app/library/abacatepay.svg",
+    "category": "payment"
+  },
+  "twitter": {
+    "source": "https://svgl.app/library/twitter.svg",
+    "category": "social"
+  },
+  "matrix": {
+    "source": "https://svgl.app/library/matrix-light.svg",
+    "category": "social"
+  },
+  "arc": {
+    "source": "https://svgl.app/library/arc.svg",
+    "category": "social"
+  },
+  "infojobs": {
+    "source": "https://svgl.app/library/infojobs-logo.svg",
+    "category": "social"
+  },
+  "vk": {
+    "source": "https://svgl.app/library/vk.svg",
+    "category": "social"
+  },
+  "peerlist": {
+    "source": "https://svgl.app/library/peerlist.svg",
+    "category": "social"
+  },
+  "meta": {
+    "source": "https://svgl.app/library/meta.svg",
+    "category": "social"
+  },
+  "carrd": {
+    "source": "https://svgl.app/library/carrd.svg",
+    "category": "social"
+  },
+  "daily-dev": {
+    "source": "https://svgl.app/library/daily-dev-ligth.svg",
+    "category": "social"
+  },
+  "zulip": {
+    "source": "https://svgl.app/library/zulip.svg",
+    "category": "social"
+  },
+  "lua": {
+    "source": "https://svgl.app/library/lua.svg",
+    "category": "languages"
+  },
+  "kotlin": {
+    "source": "https://svgl.app/library/kotlin.svg",
+    "category": "languages"
+  },
+  "javascript": {
+    "source": "https://svgl.app/library/javascript.svg",
+    "category": "languages"
+  },
+  "typescript": {
+    "source": "https://svgl.app/library/typescript.svg",
+    "category": "languages"
+  },
+  "graphql": {
+    "source": "https://svgl.app/library/graphql.svg",
+    "category": "languages"
+  },
+  "go": {
+    "source": "https://svgl.app/library/golang.svg",
+    "category": "languages"
+  },
+  "java": {
+    "source": "https://svgl.app/library/java.svg",
+    "category": "languages"
+  },
+  "ruby": {
+    "source": "https://svgl.app/library/ruby.svg",
+    "category": "languages"
+  },
+  "scala": {
+    "source": "https://svgl.app/library/scala.svg",
+    "category": "languages"
+  },
+  "swift": {
+    "source": "https://svgl.app/library/swift.svg",
+    "category": "languages"
+  },
+  "html5": {
+    "source": "https://svgl.app/library/html5.svg",
+    "category": "languages"
+  },
+  "css-new": {
+    "source": "https://svgl.app/library/css.svg",
+    "category": "languages"
+  },
+  "css": {
+    "source": "https://svgl.app/library/css_old.svg",
+    "category": "languages"
+  },
+  "python": {
+    "source": "https://svgl.app/library/python.svg",
+    "category": "languages"
+  },
+  "solidity": {
+    "source": "https://svgl.app/library/solidity.svg",
+    "category": "languages"
+  },
+  "dart": {
+    "source": "https://svgl.app/library/dart.svg",
+    "category": "languages"
+  },
+  "php": {
+    "source": "https://svgl.app/library/php.svg",
+    "category": "languages"
+  },
+  "sass": {
+    "source": "https://svgl.app/library/sass.svg",
+    "category": "languages"
+  },
+  "bash": {
+    "source": "https://svgl.app/library/bash.svg",
+    "category": "languages"
+  },
+  "c": {
+    "source": "https://svgl.app/library/c.svg",
+    "category": "languages"
+  },
+  "cpp": {
+    "source": "https://svgl.app/library/c-plusplus.svg",
+    "category": "languages"
+  },
+  "cobol": {
+    "source": "https://svgl.app/library/cobol.svg",
+    "category": "languages"
+  },
+  "fortran": {
+    "source": "https://svgl.app/library/fortran.svg",
+    "category": "languages"
+  },
+  "haskell": {
+    "source": "https://svgl.app/library/haskell.svg",
+    "category": "languages"
+  },
+  "matlab": {
+    "source": "https://svgl.app/library/matlab.svg",
+    "category": "languages"
+  },
+  "r": {
+    "source": "https://svgl.app/library/r.svg",
+    "category": "languages"
+  },
+  "zig": {
+    "source": "https://svgl.app/library/zig.svg",
+    "category": "languages"
+  },
+  "julia": {
+    "source": "https://svgl.app/library/julia.svg",
+    "category": "languages"
+  },
+  "c-sharp": {
+    "source": "https://svgl.app/library/csharp.svg",
+    "category": "languages"
+  },
+  "markdown": {
+    "source": "https://svgl.app/library/markdown-light.svg",
+    "category": "languages"
+  },
+  "gleam": {
+    "source": "https://svgl.app/library/gleam.svg",
+    "category": "languages"
+  },
+  "svg": {
+    "source": "https://svgl.app/library/svg.svg",
+    "category": "languages"
+  },
+  "json": {
+    "source": "https://svgl.app/library/json.svg",
+    "category": "languages"
+  },
+  "powershell": {
+    "source": "https://svgl.app/library/powershell.svg",
+    "category": "languages"
+  },
+  "terraform": {
+    "source": "https://svgl.app/library/terraform.svg",
+    "category": "languages"
+  },
+  "mongodb": {
+    "source": "https://svgl.app/library/mongodb-icon-light.svg",
+    "category": "database"
+  },
+  "microsoft-access": {
+    "source": "https://svgl.app/library/microsoft-access.svg",
+    "category": "database"
+  },
+  "planetscale": {
+    "source": "https://svgl.app/library/planetscale.svg",
+    "category": "database"
+  },
+  "mariadb": {
+    "source": "https://svgl.app/library/mariadb.svg",
+    "category": "database"
+  },
+  "mysql": {
+    "source": "https://svgl.app/library/mysql-icon-light.svg",
+    "category": "database"
+  },
+  "postgresql": {
+    "source": "https://svgl.app/library/postgresql.svg",
+    "category": "database"
+  },
+  "redis": {
+    "source": "https://svgl.app/library/redis.svg",
+    "category": "database"
+  },
+  "sqlite": {
+    "source": "https://svgl.app/library/sqlite.svg",
+    "category": "database"
+  },
+  "typeorm": {
+    "source": "https://svgl.app/library/typeorm.svg",
+    "category": "database"
+  },
+  "pocketbase": {
+    "source": "https://svgl.app/library/pocket-base.svg",
+    "category": "database"
+  },
+  "surrealdb": {
+    "source": "https://svgl.app/library/surrealdb.svg",
+    "category": "database"
+  },
+  "upstash": {
+    "source": "https://svgl.app/library/upstash.svg",
+    "category": "database"
+  },
+  "neon": {
+    "source": "https://svgl.app/library/neon.svg",
+    "category": "database"
+  },
+  "microsoft-sql-server": {
+    "source": "https://svgl.app/library/sql-server.svg",
+    "category": "database"
+  },
+  "turso": {
+    "source": "https://svgl.app/library/turso-light.svg",
+    "category": "database"
+  },
+  "coldfusion": {
+    "source": "https://svgl.app/library/coldfusion.svg",
+    "category": "database"
+  },
+  "drizzle-orm": {
+    "source": "https://svgl.app/library/drizzle-orm_light.svg",
+    "category": "database"
+  },
+  "convex": {
+    "source": "https://svgl.app/library/convex.svg",
+    "category": "database"
+  },
+  "powersync": {
+    "source": "https://svgl.app/library/powersync.svg",
+    "category": "database"
+  },
+  "cockroach-labs": {
+    "source": "https://svgl.app/library/cockroachlabs-light.svg",
+    "category": "database"
   }
 }

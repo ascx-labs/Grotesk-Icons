@@ -6,6 +6,7 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
+CUSTOM_SOCIAL = json.loads((ROOT / 'icons/base/social/sources.json').read_text())
 # Requires agent-browser and a running local app.
 session = "icon-extraction"
 subprocess.run(["agent-browser", "--session", session, "open", "http://localhost:3000/library"], check=True, capture_output=True)
@@ -65,6 +66,9 @@ def extract(source, original_variant, variant, category, prefix, offset):
         label = next(label for label, names in categories.items() if name in names)
         folder = re.sub(r'[^a-z0-9]+', '-', label).strip('-')
         dest=ROOT / 'icons' / variant / folder / (name+'.svg')
+        if category == "social" and name in CUSTOM_SOCIAL and dest.exists():
+            counts.append(name)
+            continue
         dest.parent.mkdir(parents=True,exist_ok=True)
         dest.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="{center_x-side/2:g} {center_y-side/2:g} {side:g} {side:g}" fill="none">{definitions}{body}</svg>')
         counts.append(name)
