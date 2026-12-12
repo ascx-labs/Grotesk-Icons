@@ -204,6 +204,14 @@
   z-index: 1;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  [data-motion-entry] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;

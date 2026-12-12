@@ -10,15 +10,15 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
-    "@ridemountainpig/svgl-react": "^1.0.18",
+    "@ridemountainpig/svgl-react": "^1.0.20",
     "@sentry/nextjs": "^11.27.0",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cn": "^0.2.6",
-    "lucide-react": "^1.48.0",
-    "motion": "^14.3.0",
+    "lucide-react": "^1.91.0",
+    "motion": "^14.14.0",
     "next": "16.5.1",
     "prism-react-renderer": "^2.4.1",
     "prismjs": "^1.30.0",
@@ -30,14 +30,14 @@
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "babel-plugin-react-compiler": "1.0.0",
-    "eslint": "^10",
+    "eslint": "^10.17.0",
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5.9.3"
   },
   "packageManager": "bun@1.4.5",
   "ignoreScripts": [

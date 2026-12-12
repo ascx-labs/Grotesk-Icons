@@ -1,10 +1,11 @@
 import Link from "next/link";
+import * as motion from "motion/react-client";
 import { GroteskLogo } from "@/components/grotesk-logo";
 import { ThemeSwitcher } from "@/components/hangry-ui/components/theme-switcher";
 
 export function Navbar() {
   return (
-    <header className="absolute inset-x-0 top-0 z-20 border-b-0 bg-transparent text-white">
+    <motion.header data-motion-entry initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.45, delay: 0, ease: [0.22, 1, 0.36, 1] }} className="absolute inset-x-0 top-0 z-20 border-b-0 bg-transparent text-white">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <Link href="/" className="flex items-center gap-2.5" aria-label="Grotesk Icons home">
           <GroteskLogo />
@@ -15,6 +16,6 @@ export function Navbar() {
           <ThemeSwitcher className="text-white hover:bg-white/10" />
         </nav>
       </div>
-    </header>
+    </motion.header>
   );
 }
