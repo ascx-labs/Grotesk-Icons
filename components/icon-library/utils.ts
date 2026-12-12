@@ -55,3 +55,11 @@ export function getPreviewSvg(svg: string, color: string): string {
   colored = colored.replace(/stop-color="currentColor"/gi, `stop-color="${color}"`);
   return colored.replace(/<!--icon-mask-(\d+)-->/g, (_match, index: string) => masks[Number(index)]);
 }
+
+export function getExportSvg(svg: string, color: string, size: number): string {
+  const colored = getPreviewSvg(svg, color);
+  return colored.replace(/<svg\b([^>]*)>/i, (_match, attributes: string) => {
+    const withoutDimensions = attributes.replace(/\s(?:width|height)="[^"]*"/gi, "");
+    return `<svg${withoutDimensions} width="${size}" height="${size}">`;
+  });
+}

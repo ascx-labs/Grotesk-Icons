@@ -43,11 +43,11 @@ export function IconLibrary({ icons }: Readonly<IconLibraryProps>) {
   }, [icons, query, variant, category]);
 
   return <div className="min-h-screen bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100 flex flex-col lg:flex-row">
-    <IconLibrarySidebar variant={variant} category={category} onVariantChange={setVariant} onCategoryChange={setCategory} />
+    <IconLibrarySidebar category={category} onCategoryChange={setCategory} />
     <div className="flex-1 min-w-0 flex flex-col">
-      <IconLibraryToolbar size={size} onSizeChange={setSize} query={query} onQueryChange={setQuery} searchRef={searchRef} />
-      <main className="flex-1 p-4 sm:p-8"><IconGrid icons={filtered} query={query} size={size} color={color} onSelect={setSelected} /></main>
+      <IconLibraryToolbar variant={variant} onVariantChange={setVariant} color={color} onColorChange={setColor} size={size} onSizeChange={setSize} query={query} onQueryChange={setQuery} searchRef={searchRef} />
+      <main className="flex-1 p-4 sm:p-8"><IconGrid icons={filtered} query={query} size={size} color={color} favorites={new Set()} onToggleFavorite={() => undefined} onSelect={setSelected} /></main>
     </div>
-    <IconDetailModal icon={selected} color={color} onClose={() => setSelected(null)} />
+    {selected ? <IconDetailModal icon={selected} color={color} onClose={() => setSelected(null)} /> : null}
   </div>;
 }

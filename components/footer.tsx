@@ -1,13 +1,14 @@
 import Link from "next/link";
+import { GroteskLogo } from "@/components/grotesk-logo";
 
 export function Footer() {
   return (
     <footer className="border-t border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-950">
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16">
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
         <div className="grid gap-10 md:grid-cols-[1.7fr_1fr_1fr_1fr]">
           <div className="max-w-xs">
             <Link href="/" className="flex items-center gap-2.5" aria-label="Grotesk Icons home">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-neutral-900 font-mono text-xs font-bold text-white dark:bg-white dark:text-neutral-900">svg</span>
+              <GroteskLogo />
               <span className="font-semibold tracking-tight text-neutral-900 dark:text-white">Grotesk | Icons</span>
             </Link>
             <p className="mt-4 text-sm leading-6 text-neutral-500 dark:text-neutral-400">A focused collection of crisp, customizable SVG icons for modern web products.</p>
@@ -41,7 +42,7 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col gap-3 border-t border-neutral-200 pt-6 text-xs text-neutral-500 sm:flex-row sm:items-center sm:justify-between dark:border-neutral-800 dark:text-neutral-400">
           <p>© Grotesk Icons. Built for the web.</p>
-          <p>SVG assets · React-ready · Free to explore</p>
+          <p>Built by <a href="https://x.com/razeevascx" target="_blank" rel="noreferrer" className="transition-colors hover:text-neutral-900 dark:hover:text-white">x.com/razeevascx</a></p>
         </div>
       </div>
     </footer>

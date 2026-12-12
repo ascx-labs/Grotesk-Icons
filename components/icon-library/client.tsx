@@ -1,18 +1,26 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import dynamic from "next/dynamic";
 import categoryNames from "@/lib/icon-categories.json";
 import { readFavorites, writeFavorites } from "@/lib/favorites";
 import type { IconItem } from "@/lib/icons";
-import { IconDetailModal } from "./icon-detail-modal";
 import { IconGrid } from "./icon-grid";
 import { IconLibrarySidebar } from "./sidebar";
 import { IconLibraryToolbar } from "./toolbar";
+import { LibraryNavbar } from "./library-navbar";
+import { toast } from "@/components/toast";
 
-export function IconLibraryClient({ icons }: { icons: IconItem[] }) {
+const IconDetailModal = dynamic(() => import("./icon-detail-modal").then((module) => module.IconDetailModal), { ssr: false });
+
+export function IconLibraryClient() {
+  const [icons, setIcons] = useState<IconItem[]>([]);
+  const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState("");
   const [variant, setVariant] = useState<string>("outline");
   const [category, setCategory] = useState<string>("all");
+  const [liked, setLiked] = useState(false);
+  const [sidebarOpen, setSidebarOpen] = useState(false);
   const [size, setSize] = useState(80);
   const [color, setColor] = useState("currentColor");
   const [selected, setSelected] = useState<IconItem | null>(null);
@@ -20,18 +28,53 @@ export function IconLibraryClient({ icons }: { icons: IconItem[] }) {
   const searchRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
+    const controller = new AbortController();
+    fetch(`/api/icons?variant=${encodeURIComponent(variant)}`, { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw new Error("Unable to load icons");
+        return response.json() as Promise<IconItem[]>;
+      })
+      .then(setIcons)
+      .catch((error: unknown) => {
+        if (error instanceof DOMException && error.name === "AbortError") return;
+        toast.error("Could not load icons. Please refresh and try again.");
+      })
+      .finally(() => setLoading(false));
+    return () => controller.abort();
+  }, [variant]);
+
+  useEffect(() => {
     const timer = window.setTimeout(() => setFavorites(readFavorites()), 0);
     return () => window.clearTimeout(timer);
   }, []);
 
   const toggleFavorite = (name: string) => {
-    setFavorites((current) => {
-      const next = new Set(current);
-      if (next.has(name)) next.delete(name); else next.add(name);
-      writeFavorites(next);
-      return next;
-    });
+    const next = new Set(favorites);
+    const adding = !next.has(name);
+    if (adding) next.add(name); else next.delete(name);
+    setFavorites(next);
+    writeFavorites(next);
+    (adding ? toast.success : toast.neutral)(adding ? `${name} added to favorites.` : `${name} removed from favorites.`);
   };
+
+  const selectCategory = (value: string) => {
+    setLiked(false);
+    setCategory(value);
+    setSidebarOpen(false);
+  };
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const requestedVariant = params.get("variant");
+    const requestedCategory = params.get("category");
+    const timer = window.setTimeout(() => {
+      if (requestedVariant) setVariant(requestedVariant);
+      if (requestedCategory && (requestedCategory === "all" || requestedCategory === "favorites" || Object.hasOwn(categoryNames, requestedCategory))) {
+        if (requestedCategory === "favorites") setLiked(true); else setCategory(requestedCategory);
+      }
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -41,6 +84,9 @@ export function IconLibraryClient({ icons }: { icons: IconItem[] }) {
         searchRef.current?.focus();
       } else if (event.key === "Escape") {
         setSelected(null);
+        window.setTimeout(() => {
+          (document.activeElement as HTMLElement | null)?.blur();
+        }, 0);
       }
     };
     window.addEventListener("keydown", onKeyDown);
@@ -49,21 +95,29 @@ export function IconLibraryClient({ icons }: { icons: IconItem[] }) {
 
   const filtered = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
-    const members = category === "all" || category === "favorites" ? null : new Set(categoryNames[category as keyof typeof categoryNames]);
+    const members = category === "all" ? null : new Set(categoryNames[category as keyof typeof categoryNames]);
     return icons.filter((icon) => {
       if (icon.variant !== variant) return false;
-      if (category === "favorites" && !favorites.has(icon.name)) return false;
+      if (liked && !favorites.has(icon.name)) return false;
       if (members && !members.has(icon.name)) return false;
       return !normalizedQuery || icon.name.toLowerCase().includes(normalizedQuery) || icon.rawName.toLowerCase().includes(normalizedQuery);
     });
-  }, [icons, query, variant, category, favorites]);
+  }, [icons, query, variant, category, liked, favorites]);
 
-  return <div className="min-h-screen bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100 flex flex-col lg:flex-row">
-    <IconLibrarySidebar variant={variant} category={category} onVariantChange={setVariant} onCategoryChange={setCategory} />
-    <div className="flex-1 min-w-0 flex flex-col">
-      <IconLibraryToolbar color={color} onColorChange={setColor} size={size} onSizeChange={setSize} query={query} onQueryChange={setQuery} searchRef={searchRef} />
-      <main className="flex-1 p-4 sm:p-8"><IconGrid icons={filtered} query={query} size={size} color={color} favorites={favorites} onToggleFavorite={toggleFavorite} onSelect={setSelected} /></main>
+  return <div className="flex min-h-screen flex-col bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100 lg:h-dvh lg:min-h-0 lg:overflow-hidden">
+    <LibraryNavbar mobileOpen={sidebarOpen} onMenuToggle={() => setSidebarOpen((current) => !current)} />
+    <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
+    <IconLibrarySidebar category={category} onCategoryChange={selectCategory} liked={liked} onLikedChange={() => setLiked((current) => {
+      const next = !current;
+      if (next) setCategory("all");
+      setSidebarOpen(false);
+      return next;
+    })} mobileOpen={sidebarOpen} />
+    <div className="flex min-h-0 min-w-0 flex-1 flex-col">
+      <IconLibraryToolbar variant={variant} onVariantChange={(nextVariant) => { if (nextVariant !== variant) { setLoading(true); setVariant(nextVariant); } }} color={color} onColorChange={setColor} size={size} onSizeChange={setSize} query={query} onQueryChange={setQuery} searchRef={searchRef} />
+      <main className="flex min-h-0 flex-1 p-2 sm:p-3"><div className="flex min-h-0 w-full overflow-hidden rounded-md border border-neutral-300 dark:border-neutral-600"><div className="min-h-0 w-full overflow-y-auto overscroll-contain p-3 sm:p-4">{loading ? <div className="py-24 text-center text-sm text-neutral-500 dark:text-neutral-400">Loading icons…</div> : <IconGrid icons={filtered} query={query} size={size} color={color} favorites={favorites} onToggleFavorite={toggleFavorite} onSelect={setSelected} />}</div></div></main>
     </div>
-    {selected && <IconDetailModal icon={selected} color={color} onClose={() => setSelected(null)} />}
+    </div>
+    {selected ? <IconDetailModal icon={selected} color={color} onClose={() => setSelected(null)} /> : null}
   </div>;
 }
